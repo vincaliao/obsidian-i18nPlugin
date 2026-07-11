@@ -50,5 +50,18 @@
         "created_at": "2026-06-30T07:53:29.766Z",
         "updated_at": "2026-06-30T07:53:29.766Z",
         "type": "plugin"
+    },
+    {
+        "id": "rptYwOqwAdGg7g2fv_9mlFMAAd1ZUw1p",
+        "plugin": "obsidian-icon-folder",
+        "language": "zh-cn",
+        "version": "2.14.7",
+        "supported_versions": "2.14.7",
+        "title": "Iconize",
+        "description": "Iconize Localization & Tweaks",
+        "hash": "6c90662a6c90662a6c90662a6c90662a",
+        "created_at": "2026-07-11T15:24:20.844Z",
+        "updated_at": "2026-07-11T15:24:20.844Z",
+        "type": "plugin"
     }
 ]
