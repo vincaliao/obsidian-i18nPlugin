@@ -2,7 +2,7 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-hover-editor",
-        "version": "1.0.0",
+        "version": "0.11.29",
         "title": "Hover Editor",
         "description": "Hover Editor Localization & Tweaks",
         "language": "zh-cn",
