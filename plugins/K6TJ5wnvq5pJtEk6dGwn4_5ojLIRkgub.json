@@ -7,7 +7,7 @@
         "description": "Hover Editor Localization & Tweaks",
         "language": "zh-cn",
         "supportedVersions": "0.11.29",
-        "author": ""
+        "author": "winna"
     },
     "dict": {
         "main.js": {
