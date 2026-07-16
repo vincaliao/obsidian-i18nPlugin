@@ -100,7 +100,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "click",
-                    "target": "单击"
+                    "target": "click"
                 },
                 {
                     "type": "CallExpression",
