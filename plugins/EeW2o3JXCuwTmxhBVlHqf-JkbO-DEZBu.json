@@ -1,0 +1,3338 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "folder-notes",
+        "version": "1.8.26",
+        "title": "Folder notes",
+        "description": "Folder notes Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.8.26",
+        "author": "winna"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerText",
+                    "source": "Edit overview",
+                    "target": "编辑概览"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerText",
+                    "source": "markdown",
+                    "target": "markdown"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "textContent",
+                    "source": "Front matter title plugin",
+                    "target": "Front matter 标题插件"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "textContent",
+                    "source": "Folder title",
+                    "target": "文件夹标题"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Ask for file type",
+                    "target": "询问文件类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Markdown",
+                    "target": "Markdown"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "In the parent folder",
+                    "target": "在父文件夹中"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Inside the folder",
+                    "target": "在文件夹内"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "ctrl",
+                    "target": "ctrl"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Ctrl + Click",
+                    "target": "Ctrl + 点击"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "alt",
+                    "target": "Alt"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Alt + Click",
+                    "target": "Alt + 单击"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Cmd + Click",
+                    "target": "Cmd + 单击"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Option + Click",
+                    "target": "Option + 单击"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "click",
+                    "target": "单击"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Mouse click",
+                    "target": "鼠标单击"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "trash",
+                    "target": "垃圾桶"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Move to system trash",
+                    "target": "移至系统垃圾桶"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Move to Obsidian trash (.trash folder)",
+                    "target": "移至 Obsidian 垃圾桶（.trash 文件夹）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "delete",
+                    "target": "删除"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Delete permanently",
+                    "target": "永久删除"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "explorer",
+                    "target": "资源管理器"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Explorer",
+                    "target": "资源管理器"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "list",
+                    "target": "列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "List",
+                    "target": "列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "modified",
+                    "target": "修改时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Modified",
+                    "target": "修改时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "created",
+                    "target": "创建时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Created",
+                    "target": "创建时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "name",
+                    "target": "名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Name",
+                    "target": "名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "asc",
+                    "target": "asc"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Ascending",
+                    "target": "升序"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "desc",
+                    "target": "desc"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Descending",
+                    "target": "降序"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "default",
+                    "target": "default"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Default",
+                    "target": "默认"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Don't ask again",
+                    "target": "不再询问"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Requires a restart to take effect",
+                    "target": "需要重启后才能生效"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "The overview will show the subfolders and files of the folder you choose here. ",
+                    "target": "概览将显示你在此处选择的文件夹中的子文件夹和文件。 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "The regexes and wildcards are only for the folder name, not the path.",
+                    "target": "正则表达式和通配符仅适用于文件夹名称，不适用于路径。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "If you want to switch to a folder path delete the pattern first.",
+                    "target": "如果要切换到文件夹路径，请先删除该模式。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "div",
+                    "target": "div"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "span",
+                    "target": "span"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "label",
+                    "target": "label"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "li",
+                    "target": "li"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "ul",
+                    "target": "ul"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "textarea",
+                    "target": "textarea"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "br",
+                    "target": "br"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "nav",
+                    "target": "nav"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Create",
+                    "target": "创建"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Cancel",
+                    "target": "取消"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Confirm",
+                    "target": "确认"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Rename existing folder notes",
+                    "target": "重命名现有文件夹备注"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Add custom file type",
+                    "target": "添加自定义文件类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Switch",
+                    "target": "切换"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Manage",
+                    "target": "管理"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the subfolders of the folder should also be excluded",
+                    "target": "选择是否也要排除此文件夹的子文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder note should be renamed when the folder name is changed",
+                    "target": "选择当文件夹名称更改时，是否应重命名文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder should be shown in the folder overview",
+                    "target": "选择是否应在文件夹概览中显示该文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder note should be shown in the file explorer",
+                    "target": "选择是否应在文件资源管理器中显示文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if a folder note should be created when a new folder is created",
+                    "target": "选择创建新文件夹时是否应创建文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder note should be opened when the folder is opened",
+                    "target": "选择打开文件夹时是否应打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder should be collapsed when the folder note is opened",
+                    "target": "选择打开文件夹笔记时是否应折叠该文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder name should be renamed when the file name has been changed",
+                    "target": "选择当文件名更改时，是否应重命名文件夹名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if a folder note should be created when a new folder is created that matches this pattern",
+                    "target": "选择当创建与此模式匹配的新文件夹时是否应创建文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the subfolders of the folder should also be whitelisted",
+                    "target": "选择是否也应将该文件夹的子文件夹加入白名单"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the name of a folder note should be renamed when the folder name is changed",
+                    "target": "选择当文件夹名称更改时，是否应重命名文件夹笔记的名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder note should be hidden in the file explorer",
+                    "target": "选择是否在文件资源管理器中隐藏文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder note should be opened when you click on the folder",
+                    "target": "选择是否在点击文件夹时打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose the file extension for the folder notes.",
+                    "target": "选择文件夹笔记的文件扩展名。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Every folder note that matches this name will be renamed to the new folder note name.",
+                    "target": "所有名称匹配此名称的文件夹笔记都将重命名为新的文件夹笔记名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Every folder note that matches the old folder note name will be renamed to this name.",
+                    "target": "所有名称匹配旧文件夹笔记名称的文件夹笔记都将重命名为此名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "All folder notes will use this name. Use {{folder_name}} to insert the folder’s name. Existing notes won’t update automatically; click on the button to apply the new name.",
+                    "target": "所有文件夹笔记都将使用此名称。使用 {{folder_name}} 插入文件夹名称。现有笔记不会自动更新；点击按钮以应用新名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Use the actual folder name in the tab title instead of the custom folder note name (e.g., \"folder note\").",
+                    "target": "在标签标题中使用实际的文件夹名称，而不是自定义的文件夹笔记名称（例如，“folder note”）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose the default file type (canvas, Markdown, ...) used when creating new folder notes.",
+                    "target": "选择创建新文件夹笔记时使用的默认文件类型（canvas、Markdown 等）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Can be used with templater/templates plugin. If you add the location of the templates there.",
+                    "target": "可与 templater/templates 插件配合使用。如果你在那里添加模板的位置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose where to store the folder notes",
+                    "target": "选择存储文件夹笔记的位置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Delete the folder note when deleting the folder",
+                    "target": "删除文件夹时一并删除文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Move the folder note file along with the folder when it is moved",
+                    "target": "移动文件夹时一并移动文件夹笔记文件"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The key combination to create a folder note",
+                    "target": "创建文件夹笔记的快捷键组合"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Select the combination to open a folder note",
+                    "target": "选择用于打开文件夹笔记的组合键"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Ask for confirmation before deleting a folder note",
+                    "target": "删除文件夹笔记前请求确认"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "What happens to the folder note after you delete it",
+                    "target": "删除文件夹笔记后如何处理该笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Always open folder notes in a new tab unless the note is already open in the current tab.",
+                    "target": "除非文件夹笔记已在当前标签页中打开，否则始终在新标签页中打开文件夹笔记。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If a folder note is already open in a tab, focus that tab instead of creating a new one.",
+                    "target": "如果文件夹笔记已在某个标签页中打开，则聚焦到该标签页，而不是创建新标签页。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Automatically rename the folder note when the folder name is changed",
+                    "target": "文件夹名称更改时自动重命名文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Generate folder notes for every folder in the vault.",
+                    "target": "为库中的每个文件夹生成文件夹笔记。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Automatically create a folder note whenever a new folder is added.",
+                    "target": "每当添加新文件夹时，自动创建一个文件夹笔记。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Open the folder note immediately after it’s created automatically.",
+                    "target": "自动创建文件夹笔记后，立即打开它。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Also automatically create folder notes for attachment folders (e.g., \"attachments\", \"media\", etc.).",
+                    "target": "也为附件文件夹（例如“attachments”“media”等）自动创建文件夹笔记。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Automatically create a folder note when a regular note is created inside a folder. Works for supported file types only.",
+                    "target": "当在文件夹内创建常规笔记时，自动创建一个文件夹笔记。仅适用于受支持的文件类型。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Restore the same settings tab after restarting Obsidian.",
+                    "target": "重启 Obsidian 后恢复到相同的设置选项卡。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Keep the current settings tab open during the session, but reset it after a restart or reload.",
+                    "target": "在当前会话期间保持当前设置选项卡打开，但在重启或重新加载后重置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Hide the folder note file from appearing in the file explorer",
+                    "target": "隐藏文件夹笔记文件，使其不显示在文件资源管理器中"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Prevents folder notes from opening when tapping the folder name or surrounding area on mobile devices. They can now only be opened via the context menu or a command.",
+                    "target": "防止在移动设备上点击文件夹名称或其周围区域时打开文件夹笔记。现在只能通过上下文菜单或命令打开它们。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Only allow folder notes to open when clicking directly on the folder name in the file explorer",
+                    "target": "仅允许在文件资源管理器中直接点击文件夹名称时打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "When enabled, folders in the file explorer will only collapse when clicking the collapse icon next to the folder name, not when clicking near a folder name when it has a folder note.",
+                    "target": "启用后，文件资源管理器中的文件夹只有在点击文件夹名称旁边的折叠图标时才会折叠；如果该文件夹有文件夹笔记，点击文件夹名称附近将不会折叠。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Use submenus for file/folder commands",
+                    "target": "对文件/文件夹命令使用子菜单"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Automatically update the folder name in the file explorer when the front matter title plugin is enabled and the title for a folder note is changed in the front matter. This will not change the file name, only the displayed name in the file explorer.",
+                    "target": "启用 front matter 标题插件后，当在 front matter 中更改文件夹笔记的标题时，自动在文件资源管理器中更新文件夹名称。这不会更改文件名，只会更改文件资源管理器中显示的名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Highlight the folder in the file explorer when it has a folder note and the folder note is open in the editor",
+                    "target": "当文件夹具有文件夹笔记且该文件夹笔记在编辑器中打开时，在文件资源管理器中高亮显示该文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Hide the collapse icon in the file explorer next to the name of a folder when a folder only contains a folder note",
+                    "target": "当文件夹仅包含文件夹笔记时，在文件资源管理器中隐藏文件夹名称旁边的折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Hide the collapse icon in the file explorer next to the name of a folder when a folder is empty",
+                    "target": "当文件夹为空时，在文件资源管理器中隐藏文件夹名称旁边的折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Add an underline to folders that have a folder note in the file explorer",
+                    "target": "在文件资源管理器中，为具有文件夹笔记的文件夹添加下划线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Make the folder name bold in the file explorer when it has a folder note",
+                    "target": "当文件夹具有文件夹笔记时，在文件资源管理器中将文件夹名称加粗显示"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Make the folder name cursive in the file explorer when it has a folder note",
+                    "target": "当文件夹具有文件夹笔记时，在文件资源管理器中将文件夹名称显示为斜体"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Open a folder note when clicking on a folder name in the path if it is a folder note",
+                    "target": "如果路径中的文件夹名称对应的是文件夹笔记，点击该名称时打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Open the sidebar when opening a folder note through the path on mobile",
+                    "target": "在移动设备上，通过路径打开文件夹笔记时打开侧边栏"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Open the sidebar when opening a folder note through the path on desktop",
+                    "target": "在桌面端通过路径打开文件夹笔记时打开侧边栏"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Automatically update the folder name in the path when the front matter title plugin is enabled and the title for a folder note is changed in the front matter. This will not change the file name, only the displayed name in the path.",
+                    "target": "启用 front matter 标题插件后，如果在 front matter 中更改了文件夹笔记的标题，则自动更新路径中的文件夹名称。这不会更改文件名，只会更改路径中显示的名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Add an underline to folders that have a folder note in the path above a note",
+                    "target": "当笔记上方路径中的文件夹有文件夹笔记时，为其添加下划线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Make the folder name bold in the path above a note when it has a folder note",
+                    "target": "当笔记上方路径中的文件夹有文件夹笔记时，将文件夹名称加粗"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Make the folder name cursive in the path above a note when it has a folder note",
+                    "target": "当笔记上方路径中的文件夹有文件夹笔记时，将文件夹名称设为斜体"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Only show the folder name in the path and hide the folder note name.",
+                    "target": "仅显示路径中的文件夹名称，并隐藏文件夹笔记名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If enabled, the links that appear in the graph view will be updated even when you don't have the overview open somewhere.",
+                    "target": "如果启用，即使你没有在任何地方打开概览，图谱视图中显示的链接也会更新。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the overview should automatically update when you delete, create or rename a file/folder",
+                    "target": "选择在删除、创建或重命名文件/文件夹时，概览是否应自动更新"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if you want to allow drag and drop in the overview",
+                    "target": "选择是否允许在概览中进行拖放操作"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the title above the folder overview should be shown",
+                    "target": "选择是否显示文件夹概览上方的标题"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The larger the number, the smaller the title will be displayed.",
+                    "target": "数值越大，标题显示得越小。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the links in the overview should be showed in the graph view. This requires a second list under the actual overview and which is hidden by default.",
+                    "target": "选择是否在图谱视图中显示概览里的链接。这需要在实际概览下方添加第二个列表，并且默认隐藏。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the links in the link list should be in wikilink format or markdown link format (e.g., [[link]] vs [link](url)).",
+                    "target": "选择链接列表中的链接应使用 wikilink 格式还是 Markdown 链接格式（例如，[[link]] 与 [link](url)）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the folder overview should be hidden and instead only the link list should be shown",
+                    "target": "选择是否隐藏文件夹概览，并仅显示链接列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if only link list under the folder overview should be shown",
+                    "target": "选择是否仅显示文件夹概览下方的链接列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose the style of the overview (grid style soon)",
+                    "target": "选择概览的样式（网格样式即将推出）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the file tag should be shown after the file name",
+                    "target": "选择是否在文件名后显示文件标签"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if folder notes (the note itself and not the folder name) should be shown in the overview",
+                    "target": "选择是否在概览中显示文件夹笔记（笔记内容本身，而不是文件夹名称）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "File & folder = +1 depth",
+                    "target": "文件和文件夹 = +1 层级"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose how the files should be sorted",
+                    "target": "选择文件的排序方式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Show the names of folders that appear to have no files/folders in the folder overview. That's mostly the case when you set the file depth to 1.",
+                    "target": "在文件夹概览中显示看起来没有文件/文件夹的文件夹名称。这种情况大多会在你将文件深度设置为 1 时出现。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Remove the collapse icon next to the folder name for folder notes when they only contain the folder note itself",
+                    "target": "当文件夹笔记仅包含文件夹笔记本身时，移除文件夹名称旁边的折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose if the collapsed condition should be stored until you restart Obsidian",
+                    "target": "选择是否将折叠状态保存到你重新启动 Obsidian 之前"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Collapse every folder in the file explorer in the overview by default",
+                    "target": "默认在概览中的文件资源管理器里折叠所有文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Replace the folder/file name with the title from the Front Matter Title Plugin. This requires the plugin to be installed and enabled.",
+                    "target": "将文件夹/文件名称替换为 Front Matter Title Plugin 中的标题。这需要已安装并启用该插件。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Folders that override the excluded folders/patterns",
+                    "target": "覆盖排除文件夹/模式的文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Include subfolders",
+                    "target": "包含子文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable folder name sync",
+                    "target": "禁用文件夹名称同步"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Don't show folder in folder overview",
+                    "target": "不要在文件夹概览中显示该文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Show folder note in the file explorer",
+                    "target": "在文件资源管理器中显示文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable auto creation of folder notes in this folder",
+                    "target": "禁用在此文件夹中自动创建文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable open folder note",
+                    "target": "禁用打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Collapse folder when opening folder note",
+                    "target": "打开文件夹笔记时折叠文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Enable folder name sync",
+                    "target": "启用文件夹名称同步"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Show folder in folder overview",
+                    "target": "在文件夹概览中显示文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide folder note in file explorer",
+                    "target": "在文件资源管理器中隐藏文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Allow auto creation of folder notes in this folder",
+                    "target": "允许在此文件夹中自动创建文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Open folder note when clicking on the folder",
+                    "target": "点击文件夹时打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Don't collapse folder when opening folder note",
+                    "target": "打开文件夹笔记时不折叠文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Enter the name of the extension (only the short form, e.g. \"md\")",
+                    "target": "输入扩展名（仅短格式，例如“md”）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Folder note file extension",
+                    "target": "文件夹笔记文件扩展名"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Old folder note name",
+                    "target": "旧文件夹笔记名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "New folder note name",
+                    "target": "新文件夹笔记名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Folder note name template",
+                    "target": "文件夹笔记名称模板"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Display folder name in tab title",
+                    "target": "在标签标题中显示文件夹名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Default file type for new folder notes",
+                    "target": "新建文件夹笔记的默认文件类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Supported file types",
+                    "target": "支持的文件类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Template path",
+                    "target": "模板路径"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Storage location",
+                    "target": "存储位置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Delete folder notes when deleting the folder",
+                    "target": "删除文件夹时同时删除文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Move folder notes when moving the folder",
+                    "target": "移动文件夹时同时移动文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Key for creating folder note",
+                    "target": "创建文件夹笔记的快捷键"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Key for opening folder note",
+                    "target": "打开文件夹笔记的快捷键"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Confirm folder note deletion",
+                    "target": "确认删除文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Deleted folder notes",
+                    "target": "已删除的文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Open folder note in a new tab by default",
+                    "target": "默认在新标签页中打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Focus existing tab instead of creating a new one",
+                    "target": "聚焦现有标签页而不是新建标签页"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Sync folder name",
+                    "target": "同步文件夹名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Create folder notes for all folders",
+                    "target": "为所有文件夹创建文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto-create on folder creation",
+                    "target": "创建文件夹时自动创建"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto-open after creation",
+                    "target": "创建后自动打开"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto-create for attachment folders",
+                    "target": "自动为附件文件夹创建"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto-create when creating notes",
+                    "target": "创建笔记时自动创建"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Enable front matter title plugin integration",
+                    "target": "启用 Front Matter 标题插件集成"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Persist tab after restart",
+                    "target": "重启后保留标签页"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Persist tab during session only",
+                    "target": "仅在当前会话期间保留标签页"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide folder note",
+                    "target": "隐藏文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable click-to-open folder note on mobile",
+                    "target": "在移动端禁用点击打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Open folder notes by only clicking directly on the folder name",
+                    "target": "仅在直接点击文件夹名称时打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable folder collapsing",
+                    "target": "禁用文件夹折叠"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Use submenus",
+                    "target": "使用子菜单"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto update folder name in the file explorer (front matter title plugin only)",
+                    "target": "在文件资源管理器中自动更新文件夹名称（仅限 front matter title 插件）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Highlight folder in the file explorer",
+                    "target": "在文件资源管理器中高亮文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide collapse icon",
+                    "target": "隐藏折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide collapse icon for every empty folder",
+                    "target": "为每个空文件夹隐藏折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide collapse icon also when only the attachment folder is in the same folder",
+                    "target": "当同一文件夹中仅有附件文件夹时也隐藏折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Underline the name of folder notes",
+                    "target": "为文件夹笔记名称添加下划线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Bold the name of folder notes",
+                    "target": "将文件夹笔记名称加粗"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Cursive the name of folder notes",
+                    "target": "将文件夹笔记名称设为斜体"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Open folder note through path",
+                    "target": "通过路径打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Open sidebar when opening a folder note through path (mobile only)",
+                    "target": "通过路径打开文件夹笔记时打开侧边栏（仅限移动端）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Open sidebar when opening a folder note through path (desktop only)",
+                    "target": "通过路径打开文件夹笔记时打开侧边栏（仅限桌面端）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto update folder name in the path (front matter title plugin only)",
+                    "target": "自动更新路径中的文件夹名称（仅适用于 front matter title 插件）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Underline folders in the path",
+                    "target": "为路径中的文件夹添加下划线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Bold folders in the path",
+                    "target": "将路径中的文件夹名称加粗"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Cursive the name of folder notes in the path",
+                    "target": "将路径中文件夹笔记的名称设为斜体"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide folder note name in the path",
+                    "target": "隐藏路径中的文件夹笔记名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto-update links without opening the overview",
+                    "target": "无需打开概览即可自动更新链接"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Auto sync",
+                    "target": "自动同步"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Allow drag and drop",
+                    "target": "允许拖放"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Show the title",
+                    "target": "显示标题"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Title",
+                    "target": "标题"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Title size",
+                    "target": "标题大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Folder path for the overview",
+                    "target": "概览的文件夹路径"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Use actual links",
+                    "target": "使用实际链接"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Use wikilinks",
+                    "target": "使用维基链接"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide folder overview",
+                    "target": "隐藏文件夹概览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide link list",
+                    "target": "隐藏链接列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Overview style",
+                    "target": "概览样式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Include types",
+                    "target": "包含类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable file tag",
+                    "target": "禁用文件标签"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Show folder notes",
+                    "target": "显示文件夹注释"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "File depth",
+                    "target": "文件深度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Sort files by",
+                    "target": "文件排序方式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Show folder names of folders that appear empty in the folder overview",
+                    "target": "在文件夹概览中显示看起来为空的文件夹名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Only show empty folders which are on the first level of the folder overview",
+                    "target": "仅显示文件夹概览第一层中的空文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Disable collapse icon for folder notes",
+                    "target": "禁用文件夹注释的折叠图标"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Store collapsed condition",
+                    "target": "保存折叠状态"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Collapse all in the tree by default",
+                    "target": "默认折叠树中的所有项"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Front Matter Title Plugin integration",
+                    "target": "Front Matter Title 插件集成"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Add whitelisted folder",
+                    "target": "添加白名单文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Manage excluded folders",
+                    "target": "管理已排除的文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Whitelisted folders",
+                    "target": "白名单文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Exclude folder default settings",
+                    "target": "排除文件夹默认设置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Exclude pattern default settings",
+                    "target": "排除模式默认设置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Add excluded folder",
+                    "target": "添加已排除的文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Select overview",
+                    "target": "选择概览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Pattern",
+                    "target": "模式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Folder path",
+                    "target": "文件夹路径"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Enter the old folder note name",
+                    "target": "输入旧文件夹笔记名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Enter the new folder note name",
+                    "target": "输入新的文件夹笔记名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Template path",
+                    "target": "模板路径"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Edit folder overview",
+                    "target": "编辑文件夹概览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Rename",
+                    "target": "重命名"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Delete",
+                    "target": "删除"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Create folder note",
+                    "target": "创建文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Remove folder from excluded folders",
+                    "target": "从排除的文件夹中移除该文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Remove folder from detached folders",
+                    "target": "从分离的文件夹中移除该文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Exclude folder from folder notes",
+                    "target": "将文件夹从文件夹笔记中排除"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Delete folder note",
+                    "target": "删除文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Open folder note",
+                    "target": "打开文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Detach folder note",
+                    "target": "分离文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Copy Obsidian URL",
+                    "target": "复制 Obsidian URL"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Hide folder note in explorer",
+                    "target": "在资源管理器中隐藏文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Show folder note in explorer",
+                    "target": "在资源管理器中显示文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Create Markdown folder note",
+                    "target": "创建 Markdown 文件夹笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Folder note commands",
+                    "target": "文件夹笔记命令"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Insert folder overview",
+                    "target": "插入文件夹概览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Edit pattern",
+                    "target": "编辑模式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Move up",
+                    "target": "上移"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Move down",
+                    "target": "下移"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Delete pattern",
+                    "target": "删除模式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Edit folder note",
+                    "target": "编辑文件夹备注"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Delete excluded folder",
+                    "target": "删除已排除的文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Create folder notes",
+                    "target": "创建文件夹备注"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Add whitelisted folder",
+                    "target": "添加白名单文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Add excluded folder",
+                    "target": "添加已排除的文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "IndexedDB is blocked:",
+                    "target": "IndexedDB 被阻止："
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "This extension is already supported",
+                    "target": "此扩展名已受支持"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Please choose a file extension",
+                    "target": "请选择一个文件扩展名"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Folder overview: Couldn't find the folder",
+                    "target": "文件夹概览：找不到该文件夹"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Starting to update folder notes...",
+                    "target": "开始更新文件夹备注..."
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Finished updating folder notes",
+                    "target": "已完成更新文件夹备注"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Starting to switch storage location...",
+                    "target": "开始切换存储位置..."
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Finished switching storage location",
+                    "target": "已完成切换存储位置"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Folder already exists",
+                    "target": "文件夹已存在"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "File name cannot contain any of the following characters: * \" \\ / < > : | ?",
+                    "target": "文件名不能包含以下任意字符：* \" \\ / < > : | ?"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "File name cannot end with a dot",
+                    "target": "文件名不能以句点结尾"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Folder note already exists",
+                    "target": "文件夹备注已存在"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "File already exists",
+                    "target": "文件已存在"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Successfully removed folder from excluded folders",
+                    "target": "已成功将文件夹从排除文件夹中移除"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Successfully excluded folder from folder notes",
+                    "target": "已成功将文件夹从文件夹笔记中排除"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "A folder with the same name already exists",
+                    "target": "已存在同名文件夹"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Indexing files for folder overview plugin...",
+                    "target": "正在为文件夹概览插件索引文件..."
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Indexed files for folder overview plugin.",
+                    "target": "已为文件夹概览插件完成文件索引。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Error creating folder overview (folder notes plugin) - check console for more details",
+                    "target": "创建文件夹概览时出错（文件夹笔记插件）- 请查看控制台获取更多详细信息"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Error handling file creation",
+                    "target": "处理文件创建时出错"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "ofn-list-item-remove setting-hotkey-icon",
+                    "target": "ofn-list-item-remove setting-hotkey-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "clickable-icon setting-restore-hotkey-button",
+                    "target": "clickable-icon setting-restore-hotkey-button"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item-children nav-folder-children",
+                    "target": "tree-item-children nav-folder-children"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item nav-folder",
+                    "target": "tree-item nav-folder"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item-self is-clickable nav-folder-title",
+                    "target": "tree-item-self is-clickable nav-folder-title"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item-inner nav-folder-title-content",
+                    "target": "tree-item-inner nav-folder-title-content"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item-icon collapse-icon nav-folder-collapse-indicator fn-folder-overview-collapse-icon",
+                    "target": "tree-item-icon collapse-icon nav-folder-collapse-indicator fn-folder-overview-collapse-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item nav-file",
+                    "target": "tree-item nav-file"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item-self is-clickable nav-file-title pointer-cursor",
+                    "target": "tree-item-self is-clickable nav-file-title pointer-cursor"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "tree-item-inner nav-file-title-content",
+                    "target": "tree-item-inner nav-file-title-content"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "folder-overview-list folder-list",
+                    "target": "folder-overview-list folder-list"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "folder-overview-list-item folder-name-item internal-link",
+                    "target": "folder-overview-list-item folder-name-item internal-link"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "folder-overview-list-item folder-name-item",
+                    "target": "folder-overview-list-item folder-name-item"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "folder-overview-list file-link",
+                    "target": "folder-overview-list file-link"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Markdown",
+                    "target": "Markdown"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Canvas",
+                    "target": "Canvas"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Bases",
+                    "target": "Bases"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Excalidraw",
+                    "target": "Excalidraw"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Custom extension",
+                    "target": "自定义扩展名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Folder",
+                    "target": "文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "PDF",
+                    "target": "PDF"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Image",
+                    "target": "图片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Audio",
+                    "target": "音频"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "Video",
+                    "target": "视频"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "All other file types",
+                    "target": "所有其他文件类型"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "All file types",
+                    "target": "所有文件类型"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "You need to set the Templates folder in the Templater settings first.",
+                    "target": "你需要先在 Templater 设置中设置 Templates 文件夹。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "General",
+                    "target": "常规"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Folder overview",
+                    "target": "文件夹概览"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Exclude folders",
+                    "target": "排除文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "File explorer",
+                    "target": "文件资源管理器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Path",
+                    "target": "路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Use this file as the folder note for its parent folder",
+                    "target": "将此文件用作其父文件夹的文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Make a folder with this file as its folder note",
+                    "target": "使用此文件作为文件夹笔记创建文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Create Markdown folder note for this folder",
+                    "target": "为此文件夹创建 Markdown 文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Delete this folder's linked note",
+                    "target": "删除此文件夹的关联笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Delete folder note of current active folder in file explorer",
+                    "target": "删除文件资源管理器中当前活动文件夹的文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Open this folder's linked note",
+                    "target": "打开此文件夹的关联笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Open folder note of current active folder in file explorer",
+                    "target": "打开文件资源管理器中当前活动文件夹的文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Create folder note from selection",
+                    "target": "从所选内容创建文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Edit folder overview",
+                    "target": "编辑文件夹概览"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Insert folder overview",
+                    "target": "插入文件夹概览"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "placeholder",
+                    "source": "Enter the name of the folder",
+                    "target": "输入文件夹名称"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "A folder note for this folder already exists",
+                    "target": "此文件夹的文件夹笔记已存在"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Are you sure you want to turn the note into a folder note and rename the existing folder note?",
+                    "target": "确定要将该笔记转换为文件夹笔记，并重命名现有的文件夹笔记吗？"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Rename and don't ask again",
+                    "target": "重命名并且不再询问"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Don't ask again",
+                    "target": "不再询问"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Rename",
+                    "target": "重命名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Cancel",
+                    "target": "取消"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Delete folder note",
+                    "target": "删除文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "It will be moved to your system trash.",
+                    "target": "它将被移动到系统回收站。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "It will be moved to your Obsidian trash, which is located in the \".trash\" hidden folder in your vault.",
+                    "target": "它将被移动到 Obsidian 回收站，该回收站位于库中的隐藏文件夹“.trash”内。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "It will be permanently deleted.",
+                    "target": "它将被永久删除。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Delete and don't ask again",
+                    "target": "删除且不再询问"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Delete",
+                    "target": "删除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Excluded folder settings",
+                    "target": "排除文件夹设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Pattern settings",
+                    "target": "模式设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Whitelisted folder settings",
+                    "target": "白名单文件夹设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Whitelisted pattern settings",
+                    "target": "白名单模式设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Extension name",
+                    "target": "扩展名称"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Create folder note for every folder",
+                    "target": "为每个文件夹创建文件夹笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Make sure to backup your vault before using this feature.",
+                    "target": "使用此功能前，请务必备份你的库。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "This feature will create a folder note for every folder in your vault.",
+                    "target": "此功能将为你的库中的每个文件夹创建一个文件夹笔记。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Every folder that already has a folder note will be ignored.",
+                    "target": "已包含文件夹笔记的每个文件夹都将被忽略。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Every excluded folder will be ignored.",
+                    "target": "每个被排除的文件夹都将被忽略。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Keyboard shortcuts",
+                    "target": "键盘快捷键"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Folder note behavior",
+                    "target": "文件夹笔记行为"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Automation settings",
+                    "target": "自动化设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Integration & compatibility",
+                    "target": "集成与兼容性"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Session & persistence",
+                    "target": "会话与持久化"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Style settings",
+                    "target": "样式设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Folder overview settings",
+                    "target": "文件夹概览设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Default folder overview settings",
+                    "target": "默认文件夹概览设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Save",
+                    "target": "保存"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Global settings",
+                    "target": "全局设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Overviews default settings",
+                    "target": "概览默认设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Edit the default settings for new folder overviews, ",
+                    "target": "编辑新建文件夹概览的默认设置，"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "this won't apply to already existing overviews.",
+                    "target": "这不会应用到已存在的概览。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Find more information about the title in the documentation. There is also a list of variables you can use",
+                    "target": "在文档中查找有关标题的更多信息。其中还列出了您可以使用的变量"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Find more information about this setting in the documentation.",
+                    "target": "在文档中查找有关此设置的更多信息。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Manage whitelisted folders",
+                    "target": "管理白名单文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Folder Overview settings",
+                    "target": "文件夹概览设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "{{folderName}} overview",
+                    "target": "{{folderName}} 概览"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "checkbox",
+                    "target": "checkbox"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "appendText(\"Don't ask again\")",
+                    "target": "appendText(\"Don't ask again\")"
+                },
+                {
+                    "source": "setName(\"Include subfolders\")",
+                    "target": "setName(\"Include subfolders\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the subfolders of the folder should also be excluded\")",
+                    "target": "setDesc(\"Choose if the subfolders of the folder should also be excluded\")"
+                },
+                {
+                    "source": "setName(\"Disable folder name sync\")",
+                    "target": "setName(\"Disable folder name sync\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder note should be renamed when the folder name is changed\")",
+                    "target": "setDesc(\"Choose if the folder note should be renamed when the folder name is changed\")"
+                },
+                {
+                    "source": "setName(\"Don't show folder in folder overview\")",
+                    "target": "setName(\"Don't show folder in folder overview\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder should be shown in the folder overview\")",
+                    "target": "setDesc(\"Choose if the folder should be shown in the folder overview\")"
+                },
+                {
+                    "source": "setName(\"Show folder note in the file explorer\")",
+                    "target": "setName(\"Show folder note in the file explorer\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder note should be shown in the file explorer\")",
+                    "target": "setDesc(\"Choose if the folder note should be shown in the file explorer\")"
+                },
+                {
+                    "source": "setName(\"Disable auto creation of folder notes in this folder\")",
+                    "target": "setName(\"Disable auto creation of folder notes in this folder\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if a folder note should be created when a new folder is created\")",
+                    "target": "setDesc(\"Choose if a folder note should be created when a new folder is created\")"
+                },
+                {
+                    "source": "setName(\"Disable open folder note\")",
+                    "target": "setName(\"Disable open folder note\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder note should be opened when the folder is opened\")",
+                    "target": "setDesc(\"Choose if the folder note should be opened when the folder is opened\")"
+                },
+                {
+                    "source": "setName(\"Collapse folder when opening folder note\")",
+                    "target": "setName(\"Collapse folder when opening folder note\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder should be collapsed when the folder note is opened\")",
+                    "target": "setDesc(\"Choose if the folder should be collapsed when the folder note is opened\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder name should be renamed when the file name has been changed\")",
+                    "target": "setDesc(\"Choose if the folder name should be renamed when the file name has been changed\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if a folder note should be created when a new folder is created that matches this pattern\")",
+                    "target": "setDesc(\"Choose if a folder note should be created when a new folder is created that matches this pattern\")"
+                },
+                {
+                    "source": "setTooltip(\"Edit pattern\")",
+                    "target": "setTooltip(\"Edit pattern\")"
+                },
+                {
+                    "source": "setTooltip(\"Move up\")",
+                    "target": "setTooltip(\"Move up\")"
+                },
+                {
+                    "source": "setTooltip(\"Move down\")",
+                    "target": "setTooltip(\"Move down\")"
+                },
+                {
+                    "source": "setTooltip(\"Delete pattern\")",
+                    "target": "setTooltip(\"Delete pattern\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the subfolders of the folder should also be whitelisted\")",
+                    "target": "setDesc(\"Choose if the subfolders of the folder should also be whitelisted\")"
+                },
+                {
+                    "source": "setName(\"Enable folder name sync\")",
+                    "target": "setName(\"Enable folder name sync\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the name of a folder note should be renamed when the folder name is changed\")",
+                    "target": "setDesc(\"Choose if the name of a folder note should be renamed when the folder name is changed\")"
+                },
+                {
+                    "source": "setName(\"Show folder in folder overview\")",
+                    "target": "setName(\"Show folder in folder overview\")"
+                },
+                {
+                    "source": "setName(\"Hide folder note in file explorer\")",
+                    "target": "setName(\"Hide folder note in file explorer\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder note should be hidden in the file explorer\")",
+                    "target": "setDesc(\"Choose if the folder note should be hidden in the file explorer\")"
+                },
+                {
+                    "source": "setName(\"Allow auto creation of folder notes in this folder\")",
+                    "target": "setName(\"Allow auto creation of folder notes in this folder\")"
+                },
+                {
+                    "source": "setName(\"Open folder note when clicking on the folder\")",
+                    "target": "setName(\"Open folder note when clicking on the folder\")"
+                },
+                {
+                    "source": "setName(\"Don't collapse folder when opening folder note\")",
+                    "target": "setName(\"Don't collapse folder when opening folder note\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder note should be opened when you click on the folder\")",
+                    "target": "setDesc(\"Choose if the folder note should be opened when you click on the folder\")"
+                },
+                {
+                    "source": "setPlaceholder(\"Folder path\")",
+                    "target": "setPlaceholder(\"Folder path\")"
+                },
+                {
+                    "source": "setTooltip(\"Edit folder note\")",
+                    "target": "setTooltip(\"Edit folder note\")"
+                },
+                {
+                    "source": "setTooltip(\"Delete excluded folder\")",
+                    "target": "setTooltip(\"Delete excluded folder\")"
+                },
+                {
+                    "source": "setName('Enter the name of the extension (only the short form, e.g. \"md\")')",
+                    "target": "setName('Enter the name of the extension (only the short form, e.g. \"md\")')"
+                },
+                {
+                    "source": "Notice(\"This extension is already supported\")",
+                    "target": "Notice(\"This extension is already supported\")"
+                },
+                {
+                    "source": "setName(\"Folder note file extension\")",
+                    "target": "setName(\"Folder note file extension\")"
+                },
+                {
+                    "source": "setDesc(\"Choose the file extension for the folder notes.\")",
+                    "target": "setDesc(\"Choose the file extension for the folder notes.\")"
+                },
+                {
+                    "source": "Notice(\"Please choose a file extension\")",
+                    "target": "Notice(\"Please choose a file extension\")"
+                },
+                {
+                    "source": "setText(`${((_a = file.parent) == null ? void 0 : _a.path) !== \"/\" ? ((_b = file.parent) == null ? void 0 : _b.path) + \"/\" : \"\"}${file.name}`)",
+                    "target": "setText(`${((_a = file.parent) == null ? void 0 : _a.path) !== \"/\" ? ((_b = file.parent) == null ? void 0 : _b.path) + \"/\" : \"\"}${file.name}`)"
+                },
+                {
+                    "source": "setName(\"Old folder note name\")",
+                    "target": "setName(\"Old folder note name\")"
+                },
+                {
+                    "source": "setDesc(\"Every folder note that matches this name will be renamed to the new folder note name.\")",
+                    "target": "setDesc(\"Every folder note that matches this name will be renamed to the new folder note name.\")"
+                },
+                {
+                    "source": "setPlaceholder(\"Enter the old folder note name\")",
+                    "target": "setPlaceholder(\"Enter the old folder note name\")"
+                },
+                {
+                    "source": "setName(\"New folder note name\")",
+                    "target": "setName(\"New folder note name\")"
+                },
+                {
+                    "source": "setDesc(\"Every folder note that matches the old folder note name will be renamed to this name.\")",
+                    "target": "setDesc(\"Every folder note that matches the old folder note name will be renamed to this name.\")"
+                },
+                {
+                    "source": "setPlaceholder(\"Enter the new folder note name\")",
+                    "target": "setPlaceholder(\"Enter the new folder note name\")"
+                },
+                {
+                    "source": "setName(\"Folder note name template\")",
+                    "target": "setName(\"Folder note name template\")"
+                },
+                {
+                    "source": "setButtonText(\"Rename existing folder notes\")",
+                    "target": "setButtonText(\"Rename existing folder notes\")"
+                },
+                {
+                    "source": "appendText(\"Requires a restart to take effect\")",
+                    "target": "appendText(\"Requires a restart to take effect\")"
+                },
+                {
+                    "source": "setName(\"Display folder name in tab title\")",
+                    "target": "setName(\"Display folder name in tab title\")"
+                },
+                {
+                    "source": "setDesc('Use the actual folder name in the tab title instead of the custom folder note name (e.g., \"folder note\").')",
+                    "target": "setDesc('Use the actual folder name in the tab title instead of the custom folder note name (e.g., \"folder note\").')"
+                },
+                {
+                    "source": "setName(\"Default file type for new folder notes\")",
+                    "target": "setName(\"Default file type for new folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"Choose the default file type (canvas, Markdown, ...) used when creating new folder notes.\")",
+                    "target": "setDesc(\"Choose the default file type (canvas, Markdown, ...) used when creating new folder notes.\")"
+                },
+                {
+                    "source": "setName(\"Supported file types\")",
+                    "target": "setName(\"Supported file types\")"
+                },
+                {
+                    "source": "setButtonText(\"Add custom file type\")",
+                    "target": "setButtonText(\"Add custom file type\")"
+                },
+                {
+                    "source": "setDesc(\"Can be used with templater/templates plugin. If you add the location of the templates there.\")",
+                    "target": "setDesc(\"Can be used with templater/templates plugin. If you add the location of the templates there.\")"
+                },
+                {
+                    "source": "setName(\"Template path\")",
+                    "target": "setName(\"Template path\")"
+                },
+                {
+                    "source": "setPlaceholder(\"Template path\")",
+                    "target": "setPlaceholder(\"Template path\")"
+                },
+                {
+                    "source": "setName(\"Storage location\")",
+                    "target": "setName(\"Storage location\")"
+                },
+                {
+                    "source": "setDesc(\"Choose where to store the folder notes\")",
+                    "target": "setDesc(\"Choose where to store the folder notes\")"
+                },
+                {
+                    "source": "setName(\"Delete folder notes when deleting the folder\")",
+                    "target": "setName(\"Delete folder notes when deleting the folder\")"
+                },
+                {
+                    "source": "setDesc(\"Delete the folder note when deleting the folder\")",
+                    "target": "setDesc(\"Delete the folder note when deleting the folder\")"
+                },
+                {
+                    "source": "setName(\"Move folder notes when moving the folder\")",
+                    "target": "setName(\"Move folder notes when moving the folder\")"
+                },
+                {
+                    "source": "setDesc(\"Move the folder note file along with the folder when it is moved\")",
+                    "target": "setDesc(\"Move the folder note file along with the folder when it is moved\")"
+                },
+                {
+                    "source": "setName(\"Key for creating folder note\")",
+                    "target": "setName(\"Key for creating folder note\")"
+                },
+                {
+                    "source": "setDesc(\"The key combination to create a folder note\")",
+                    "target": "setDesc(\"The key combination to create a folder note\")"
+                },
+                {
+                    "source": "setName(\"Key for opening folder note\")",
+                    "target": "setName(\"Key for opening folder note\")"
+                },
+                {
+                    "source": "setDesc(\"Select the combination to open a folder note\")",
+                    "target": "setDesc(\"Select the combination to open a folder note\")"
+                },
+                {
+                    "source": "setName(\"Confirm folder note deletion\")",
+                    "target": "setName(\"Confirm folder note deletion\")"
+                },
+                {
+                    "source": "setDesc(\"Ask for confirmation before deleting a folder note\")",
+                    "target": "setDesc(\"Ask for confirmation before deleting a folder note\")"
+                },
+                {
+                    "source": "setName(\"Deleted folder notes\")",
+                    "target": "setName(\"Deleted folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"What happens to the folder note after you delete it\")",
+                    "target": "setDesc(\"What happens to the folder note after you delete it\")"
+                },
+                {
+                    "source": "setName(\"Open folder note in a new tab by default\")",
+                    "target": "setName(\"Open folder note in a new tab by default\")"
+                },
+                {
+                    "source": "setDesc(\"Always open folder notes in a new tab unless the note is already open in the current tab.\")",
+                    "target": "setDesc(\"Always open folder notes in a new tab unless the note is already open in the current tab.\")"
+                },
+                {
+                    "source": "setName(\"Focus existing tab instead of creating a new one\")",
+                    "target": "setName(\"Focus existing tab instead of creating a new one\")"
+                },
+                {
+                    "source": "setDesc(\"If a folder note is already open in a tab, focus that tab instead of creating a new one.\")",
+                    "target": "setDesc(\"If a folder note is already open in a tab, focus that tab instead of creating a new one.\")"
+                },
+                {
+                    "source": "setName(\"Sync folder name\")",
+                    "target": "setName(\"Sync folder name\")"
+                },
+                {
+                    "source": "setDesc(\"Automatically rename the folder note when the folder name is changed\")",
+                    "target": "setDesc(\"Automatically rename the folder note when the folder name is changed\")"
+                },
+                {
+                    "source": "setName(\"Create folder notes for all folders\")",
+                    "target": "setName(\"Create folder notes for all folders\")"
+                },
+                {
+                    "source": "setDesc(\"Generate folder notes for every folder in the vault.\")",
+                    "target": "setDesc(\"Generate folder notes for every folder in the vault.\")"
+                },
+                {
+                    "source": "setTooltip(\"Create folder notes\")",
+                    "target": "setTooltip(\"Create folder notes\")"
+                },
+                {
+                    "source": "setName(\"Auto-create on folder creation\")",
+                    "target": "setName(\"Auto-create on folder creation\")"
+                },
+                {
+                    "source": "setDesc(\"Automatically create a folder note whenever a new folder is added.\")",
+                    "target": "setDesc(\"Automatically create a folder note whenever a new folder is added.\")"
+                },
+                {
+                    "source": "setName(\"Auto-open after creation\")",
+                    "target": "setName(\"Auto-open after creation\")"
+                },
+                {
+                    "source": "setName(\"Auto-create for attachment folders\")",
+                    "target": "setName(\"Auto-create for attachment folders\")"
+                },
+                {
+                    "source": "setDesc('Also automatically create folder notes for attachment folders (e.g., \"attachments\", \"media\", etc.).')",
+                    "target": "setDesc('Also automatically create folder notes for attachment folders (e.g., \"attachments\", \"media\", etc.).')"
+                },
+                {
+                    "source": "setName(\"Auto-create when creating notes\")",
+                    "target": "setName(\"Auto-create when creating notes\")"
+                },
+                {
+                    "source": "setDesc(\"Automatically create a folder note when a regular note is created inside a folder. Works for supported file types only.\")",
+                    "target": "setDesc(\"Automatically create a folder note when a regular note is created inside a folder. Works for supported file types only.\")"
+                },
+                {
+                    "source": "setName(\"Enable front matter title plugin integration\")",
+                    "target": "setName(\"Enable front matter title plugin integration\")"
+                },
+                {
+                    "source": "setName(\"Persist tab after restart\")",
+                    "target": "setName(\"Persist tab after restart\")"
+                },
+                {
+                    "source": "setDesc(\"Restore the same settings tab after restarting Obsidian.\")",
+                    "target": "setDesc(\"Restore the same settings tab after restarting Obsidian.\")"
+                },
+                {
+                    "source": "setName(\"Persist tab during session only\")",
+                    "target": "setName(\"Persist tab during session only\")"
+                },
+                {
+                    "source": "setDesc(\"Keep the current settings tab open during the session, but reset it after a restart or reload.\")",
+                    "target": "setDesc(\"Keep the current settings tab open during the session, but reset it after a restart or reload.\")"
+                },
+                {
+                    "source": "setName(\"Hide folder note\")",
+                    "target": "setName(\"Hide folder note\")"
+                },
+                {
+                    "source": "setDesc(\"Hide the folder note file from appearing in the file explorer\")",
+                    "target": "setDesc(\"Hide the folder note file from appearing in the file explorer\")"
+                },
+                {
+                    "source": "setName(\"Disable click-to-open folder note on mobile\")",
+                    "target": "setName(\"Disable click-to-open folder note on mobile\")"
+                },
+                {
+                    "source": "setDesc(\"Prevents folder notes from opening when tapping the folder name or surrounding area on mobile devices. They can now only be opened via the context menu or a command.\")",
+                    "target": "setDesc(\"Prevents folder notes from opening when tapping the folder name or surrounding area on mobile devices. They can now only be opened via the context menu or a command.\")"
+                },
+                {
+                    "source": "setName(\"Open folder notes by only clicking directly on the folder name\")",
+                    "target": "setName(\"Open folder notes by only clicking directly on the folder name\")"
+                },
+                {
+                    "source": "setDesc(\"Only allow folder notes to open when clicking directly on the folder name in the file explorer\")",
+                    "target": "setDesc(\"Only allow folder notes to open when clicking directly on the folder name in the file explorer\")"
+                },
+                {
+                    "source": "setName(\"Disable folder collapsing\")",
+                    "target": "setName(\"Disable folder collapsing\")"
+                },
+                {
+                    "source": "setDesc(\"When enabled, folders in the file explorer will only collapse when clicking the collapse icon next to the folder name, not when clicking near a folder name when it has a folder note.\")",
+                    "target": "setDesc(\"When enabled, folders in the file explorer will only collapse when clicking the collapse icon next to the folder name, not when clicking near a folder name when it has a folder note.\")"
+                },
+                {
+                    "source": "setName(\"Use submenus\")",
+                    "target": "setName(\"Use submenus\")"
+                },
+                {
+                    "source": "setDesc(\"Use submenus for file/folder commands\")",
+                    "target": "setDesc(\"Use submenus for file/folder commands\")"
+                },
+                {
+                    "source": "setName(\"Auto update folder name in the file explorer (front matter title plugin only)\")",
+                    "target": "setName(\"Auto update folder name in the file explorer (front matter title plugin only)\")"
+                },
+                {
+                    "source": "setDesc(\"Automatically update the folder name in the file explorer when the front matter title plugin is enabled and the title for a folder note is changed in the front matter. This will not change the file name, only the displayed name in the file explorer.\")",
+                    "target": "setDesc(\"Automatically update the folder name in the file explorer when the front matter title plugin is enabled and the title for a folder note is changed in the front matter. This will not change the file name, only the displayed name in the file explorer.\")"
+                },
+                {
+                    "source": "setName(\"Highlight folder in the file explorer\")",
+                    "target": "setName(\"Highlight folder in the file explorer\")"
+                },
+                {
+                    "source": "setDesc(\"Highlight the folder in the file explorer when it has a folder note and the folder note is open in the editor\")",
+                    "target": "setDesc(\"Highlight the folder in the file explorer when it has a folder note and the folder note is open in the editor\")"
+                },
+                {
+                    "source": "setName(\"Hide collapse icon\")",
+                    "target": "setName(\"Hide collapse icon\")"
+                },
+                {
+                    "source": "setDesc(\"Hide the collapse icon in the file explorer next to the name of a folder when a folder only contains a folder note\")",
+                    "target": "setDesc(\"Hide the collapse icon in the file explorer next to the name of a folder when a folder only contains a folder note\")"
+                },
+                {
+                    "source": "setName(\"Hide collapse icon for every empty folder\")",
+                    "target": "setName(\"Hide collapse icon for every empty folder\")"
+                },
+                {
+                    "source": "setDesc(\"Hide the collapse icon in the file explorer next to the name of a folder when a folder is empty\")",
+                    "target": "setDesc(\"Hide the collapse icon in the file explorer next to the name of a folder when a folder is empty\")"
+                },
+                {
+                    "source": "setName(\"Hide collapse icon also when only the attachment folder is in the same folder\")",
+                    "target": "setName(\"Hide collapse icon also when only the attachment folder is in the same folder\")"
+                },
+                {
+                    "source": "setName(\"Underline the name of folder notes\")",
+                    "target": "setName(\"Underline the name of folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"Add an underline to folders that have a folder note in the file explorer\")",
+                    "target": "setDesc(\"Add an underline to folders that have a folder note in the file explorer\")"
+                },
+                {
+                    "source": "setName(\"Bold the name of folder notes\")",
+                    "target": "setName(\"Bold the name of folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"Make the folder name bold in the file explorer when it has a folder note\")",
+                    "target": "setDesc(\"Make the folder name bold in the file explorer when it has a folder note\")"
+                },
+                {
+                    "source": "setName(\"Cursive the name of folder notes\")",
+                    "target": "setName(\"Cursive the name of folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"Make the folder name cursive in the file explorer when it has a folder note\")",
+                    "target": "setDesc(\"Make the folder name cursive in the file explorer when it has a folder note\")"
+                },
+                {
+                    "source": "setName(\"Open folder note through path\")",
+                    "target": "setName(\"Open folder note through path\")"
+                },
+                {
+                    "source": "setDesc(\"Open a folder note when clicking on a folder name in the path if it is a folder note\")",
+                    "target": "setDesc(\"Open a folder note when clicking on a folder name in the path if it is a folder note\")"
+                },
+                {
+                    "source": "setName(\"Open sidebar when opening a folder note through path (mobile only)\")",
+                    "target": "setName(\"Open sidebar when opening a folder note through path (mobile only)\")"
+                },
+                {
+                    "source": "setDesc(\"Open the sidebar when opening a folder note through the path on mobile\")",
+                    "target": "setDesc(\"Open the sidebar when opening a folder note through the path on mobile\")"
+                },
+                {
+                    "source": "setName(\"Open sidebar when opening a folder note through path (desktop only)\")",
+                    "target": "setName(\"Open sidebar when opening a folder note through path (desktop only)\")"
+                },
+                {
+                    "source": "setDesc(\"Open the sidebar when opening a folder note through the path on desktop\")",
+                    "target": "setDesc(\"Open the sidebar when opening a folder note through the path on desktop\")"
+                },
+                {
+                    "source": "setName(\"Auto update folder name in the path (front matter title plugin only)\")",
+                    "target": "setName(\"Auto update folder name in the path (front matter title plugin only)\")"
+                },
+                {
+                    "source": "setDesc(\"Automatically update the folder name in the path when the front matter title plugin is enabled and the title for a folder note is changed in the front matter. This will not change the file name, only the displayed name in the path.\")",
+                    "target": "setDesc(\"Automatically update the folder name in the path when the front matter title plugin is enabled and the title for a folder note is changed in the front matter. This will not change the file name, only the displayed name in the path.\")"
+                },
+                {
+                    "source": "setName(\"Underline folders in the path\")",
+                    "target": "setName(\"Underline folders in the path\")"
+                },
+                {
+                    "source": "setDesc(\"Add an underline to folders that have a folder note in the path above a note\")",
+                    "target": "setDesc(\"Add an underline to folders that have a folder note in the path above a note\")"
+                },
+                {
+                    "source": "setName(\"Bold folders in the path\")",
+                    "target": "setName(\"Bold folders in the path\")"
+                },
+                {
+                    "source": "setDesc(\"Make the folder name bold in the path above a note when it has a folder note\")",
+                    "target": "setDesc(\"Make the folder name bold in the path above a note when it has a folder note\")"
+                },
+                {
+                    "source": "setName(\"Cursive the name of folder notes in the path\")",
+                    "target": "setName(\"Cursive the name of folder notes in the path\")"
+                },
+                {
+                    "source": "setDesc(\"Make the folder name cursive in the path above a note when it has a folder note\")",
+                    "target": "setDesc(\"Make the folder name cursive in the path above a note when it has a folder note\")"
+                },
+                {
+                    "source": "setName(\"Hide folder note name in the path\")",
+                    "target": "setName(\"Hide folder note name in the path\")"
+                },
+                {
+                    "source": "setDesc(\"Only show the folder name in the path and hide the folder note name.\")",
+                    "target": "setDesc(\"Only show the folder name in the path and hide the folder note name.\")"
+                },
+                {
+                    "source": "Notice(\"Folder overview: Couldn't find the folder\")",
+                    "target": "Notice(\"Folder overview: Couldn't find the folder\")"
+                },
+                {
+                    "source": "setTitle(\"Edit folder overview\")",
+                    "target": "setTitle(\"Edit folder overview\")"
+                },
+                {
+                    "source": "setName(\"Auto-update links without opening the overview\")",
+                    "target": "setName(\"Auto-update links without opening the overview\")"
+                },
+                {
+                    "source": "setDesc(\"If enabled, the links that appear in the graph view will be updated even when you don't have the overview open somewhere.\")",
+                    "target": "setDesc(\"If enabled, the links that appear in the graph view will be updated even when you don't have the overview open somewhere.\")"
+                },
+                {
+                    "source": "setName(\"Auto sync\")",
+                    "target": "setName(\"Auto sync\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the overview should automatically update when you delete, create or rename a file/folder\")",
+                    "target": "setDesc(\"Choose if the overview should automatically update when you delete, create or rename a file/folder\")"
+                },
+                {
+                    "source": "setName(\"Allow drag and drop\")",
+                    "target": "setName(\"Allow drag and drop\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if you want to allow drag and drop in the overview\")",
+                    "target": "setDesc(\"Choose if you want to allow drag and drop in the overview\")"
+                },
+                {
+                    "source": "setName(\"Show the title\")",
+                    "target": "setName(\"Show the title\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the title above the folder overview should be shown\")",
+                    "target": "setDesc(\"Choose if the title above the folder overview should be shown\")"
+                },
+                {
+                    "source": "setName(\"Title size\")",
+                    "target": "setName(\"Title size\")"
+                },
+                {
+                    "source": "setDesc(\"The larger the number, the smaller the title will be displayed.\")",
+                    "target": "setDesc(\"The larger the number, the smaller the title will be displayed.\")"
+                },
+                {
+                    "source": "setName(\"Folder path for the overview\")",
+                    "target": "setName(\"Folder path for the overview\")"
+                },
+                {
+                    "source": "appendText(\"The overview will show the subfolders and files of the folder you choose here. \")",
+                    "target": "appendText(\"The overview will show the subfolders and files of the folder you choose here. \")"
+                },
+                {
+                    "source": "setName(\"Use actual links\")",
+                    "target": "setName(\"Use actual links\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the links in the overview should be showed in the graph view. This requires a second list under the actual overview and which is hidden by default.\")",
+                    "target": "setDesc(\"Choose if the links in the overview should be showed in the graph view. This requires a second list under the actual overview and which is hidden by default.\")"
+                },
+                {
+                    "source": "setName(\"Use wikilinks\")",
+                    "target": "setName(\"Use wikilinks\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the links in the link list should be in wikilink format or markdown link format (e.g., [[link]] vs [link](url)).\")",
+                    "target": "setDesc(\"Choose if the links in the link list should be in wikilink format or markdown link format (e.g., [[link]] vs [link](url)).\")"
+                },
+                {
+                    "source": "setName(\"Hide folder overview\")",
+                    "target": "setName(\"Hide folder overview\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the folder overview should be hidden and instead only the link list should be shown\")",
+                    "target": "setDesc(\"Choose if the folder overview should be hidden and instead only the link list should be shown\")"
+                },
+                {
+                    "source": "setName(\"Hide link list\")",
+                    "target": "setName(\"Hide link list\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if only link list under the folder overview should be shown\")",
+                    "target": "setDesc(\"Choose if only link list under the folder overview should be shown\")"
+                },
+                {
+                    "source": "setName(\"Overview style\")",
+                    "target": "setName(\"Overview style\")"
+                },
+                {
+                    "source": "setDesc(\"Choose the style of the overview (grid style soon)\")",
+                    "target": "setDesc(\"Choose the style of the overview (grid style soon)\")"
+                },
+                {
+                    "source": "setName(\"Include types\")",
+                    "target": "setName(\"Include types\")"
+                },
+                {
+                    "source": "setName(\"Disable file tag\")",
+                    "target": "setName(\"Disable file tag\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the file tag should be shown after the file name\")",
+                    "target": "setDesc(\"Choose if the file tag should be shown after the file name\")"
+                },
+                {
+                    "source": "setName(\"Show folder notes\")",
+                    "target": "setName(\"Show folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if folder notes (the note itself and not the folder name) should be shown in the overview\")",
+                    "target": "setDesc(\"Choose if folder notes (the note itself and not the folder name) should be shown in the overview\")"
+                },
+                {
+                    "source": "setName(\"File depth\")",
+                    "target": "setName(\"File depth\")"
+                },
+                {
+                    "source": "setDesc(\"File & folder = +1 depth\")",
+                    "target": "setDesc(\"File & folder = +1 depth\")"
+                },
+                {
+                    "source": "setName(\"Sort files by\")",
+                    "target": "setName(\"Sort files by\")"
+                },
+                {
+                    "source": "setDesc(\"Choose how the files should be sorted\")",
+                    "target": "setDesc(\"Choose how the files should be sorted\")"
+                },
+                {
+                    "source": "setName(\"Show folder names of folders that appear empty in the folder overview\")",
+                    "target": "setName(\"Show folder names of folders that appear empty in the folder overview\")"
+                },
+                {
+                    "source": "setDesc(\"Show the names of folders that appear to have no files/folders in the folder overview. That's mostly the case when you set the file depth to 1.\")",
+                    "target": "setDesc(\"Show the names of folders that appear to have no files/folders in the folder overview. That's mostly the case when you set the file depth to 1.\")"
+                },
+                {
+                    "source": "setName(\"Only show empty folders which are on the first level of the folder overview\")",
+                    "target": "setName(\"Only show empty folders which are on the first level of the folder overview\")"
+                },
+                {
+                    "source": "setName(\"Disable collapse icon for folder notes\")",
+                    "target": "setName(\"Disable collapse icon for folder notes\")"
+                },
+                {
+                    "source": "setDesc(\"Remove the collapse icon next to the folder name for folder notes when they only contain the folder note itself\")",
+                    "target": "setDesc(\"Remove the collapse icon next to the folder name for folder notes when they only contain the folder note itself\")"
+                },
+                {
+                    "source": "setName(\"Store collapsed condition\")",
+                    "target": "setName(\"Store collapsed condition\")"
+                },
+                {
+                    "source": "setDesc(\"Choose if the collapsed condition should be stored until you restart Obsidian\")",
+                    "target": "setDesc(\"Choose if the collapsed condition should be stored until you restart Obsidian\")"
+                },
+                {
+                    "source": "setName(\"Collapse all in the tree by default\")",
+                    "target": "setName(\"Collapse all in the tree by default\")"
+                },
+                {
+                    "source": "setDesc(\"Collapse every folder in the file explorer in the overview by default\")",
+                    "target": "setDesc(\"Collapse every folder in the file explorer in the overview by default\")"
+                },
+                {
+                    "source": "setName(\"Front Matter Title Plugin integration\")",
+                    "target": "setName(\"Front Matter Title Plugin integration\")"
+                },
+                {
+                    "source": "setDesc(\"Replace the folder/file name with the title from the Front Matter Title Plugin. This requires the plugin to be installed and enabled.\")",
+                    "target": "setDesc(\"Replace the folder/file name with the title from the Front Matter Title Plugin. This requires the plugin to be installed and enabled.\")"
+                },
+                {
+                    "source": "setName(\"Add whitelisted folder\")",
+                    "target": "setName(\"Add whitelisted folder\")"
+                },
+                {
+                    "source": "setTooltip(\"Add whitelisted folder\")",
+                    "target": "setTooltip(\"Add whitelisted folder\")"
+                },
+                {
+                    "source": "setName(\"Manage excluded folders\")",
+                    "target": "setName(\"Manage excluded folders\")"
+                },
+                {
+                    "source": "appendText(\"The regexes and wildcards are only for the folder name, not the path.\")",
+                    "target": "appendText(\"The regexes and wildcards are only for the folder name, not the path.\")"
+                },
+                {
+                    "source": "appendText(\"If you want to switch to a folder path delete the pattern first.\")",
+                    "target": "appendText(\"If you want to switch to a folder path delete the pattern first.\")"
+                },
+                {
+                    "source": "setName(\"Whitelisted folders\")",
+                    "target": "setName(\"Whitelisted folders\")"
+                },
+                {
+                    "source": "setDesc(\"Folders that override the excluded folders/patterns\")",
+                    "target": "setDesc(\"Folders that override the excluded folders/patterns\")"
+                },
+                {
+                    "source": "setName(\"Exclude folder default settings\")",
+                    "target": "setName(\"Exclude folder default settings\")"
+                },
+                {
+                    "source": "setName(\"Exclude pattern default settings\")",
+                    "target": "setName(\"Exclude pattern default settings\")"
+                },
+                {
+                    "source": "setName(\"Add excluded folder\")",
+                    "target": "setName(\"Add excluded folder\")"
+                },
+                {
+                    "source": "setTooltip(\"Add excluded folder\")",
+                    "target": "setTooltip(\"Add excluded folder\")"
+                },
+                {
+                    "source": "Notice(\"Starting to update folder notes...\")",
+                    "target": "Notice(\"Starting to update folder notes...\")"
+                },
+                {
+                    "source": "Notice(\"Finished updating folder notes\")",
+                    "target": "Notice(\"Finished updating folder notes\")"
+                },
+                {
+                    "source": "Notice(\"Starting to switch storage location...\")",
+                    "target": "Notice(\"Starting to switch storage location...\")"
+                },
+                {
+                    "source": "Notice(\"Finished switching storage location\")",
+                    "target": "Notice(\"Finished switching storage location\")"
+                },
+                {
+                    "source": "Notice(\"Folder already exists\")",
+                    "target": "Notice(\"Folder already exists\")"
+                },
+                {
+                    "source": "Notice('File name cannot contain any of the following characters: * \" \\\\ / < > : | ?')",
+                    "target": "Notice('File name cannot contain any of the following characters: * \" \\\\ / < > : | ?')"
+                },
+                {
+                    "source": "Notice(\"File name cannot end with a dot\")",
+                    "target": "Notice(\"File name cannot end with a dot\")"
+                },
+                {
+                    "source": "Notice(\"Folder note already exists\")",
+                    "target": "Notice(\"Folder note already exists\")"
+                },
+                {
+                    "source": "Notice(\"File already exists\")",
+                    "target": "Notice(\"File already exists\")"
+                },
+                {
+                    "source": "setTitle(\"Create folder note\")",
+                    "target": "setTitle(\"Create folder note\")"
+                },
+                {
+                    "source": "setTitle(`Turn into folder note for ${folder == null ? void 0 : folder.name}`)",
+                    "target": "setTitle(`Turn into folder note for ${folder == null ? void 0 : folder.name}`)"
+                },
+                {
+                    "source": "setTitle(\"Remove folder from excluded folders\")",
+                    "target": "setTitle(\"Remove folder from excluded folders\")"
+                },
+                {
+                    "source": "Notice(\"Successfully removed folder from excluded folders\")",
+                    "target": "Notice(\"Successfully removed folder from excluded folders\")"
+                },
+                {
+                    "source": "setTitle(\"Remove folder from detached folders\")",
+                    "target": "setTitle(\"Remove folder from detached folders\")"
+                },
+                {
+                    "source": "setTitle(\"Exclude folder from folder notes\")",
+                    "target": "setTitle(\"Exclude folder from folder notes\")"
+                },
+                {
+                    "source": "Notice(\"Successfully excluded folder from folder notes\")",
+                    "target": "Notice(\"Successfully excluded folder from folder notes\")"
+                },
+                {
+                    "source": "setTitle(\"Delete folder note\")",
+                    "target": "setTitle(\"Delete folder note\")"
+                },
+                {
+                    "source": "setTitle(\"Open folder note\")",
+                    "target": "setTitle(\"Open folder note\")"
+                },
+                {
+                    "source": "setTitle(\"Detach folder note\")",
+                    "target": "setTitle(\"Detach folder note\")"
+                },
+                {
+                    "source": "setTitle(\"Copy Obsidian URL\")",
+                    "target": "setTitle(\"Copy Obsidian URL\")"
+                },
+                {
+                    "source": "setTitle(\"Hide folder note in explorer\")",
+                    "target": "setTitle(\"Hide folder note in explorer\")"
+                },
+                {
+                    "source": "setTitle(\"Show folder note in explorer\")",
+                    "target": "setTitle(\"Show folder note in explorer\")"
+                },
+                {
+                    "source": "setTitle(\"Create Markdown folder note\")",
+                    "target": "setTitle(\"Create Markdown folder note\")"
+                },
+                {
+                    "source": "setTitle(`Create ${fileType} folder note`)",
+                    "target": "setTitle(`Create ${fileType} folder note`)"
+                },
+                {
+                    "source": "setTitle(\"Folder note commands\")",
+                    "target": "setTitle(\"Folder note commands\")"
+                },
+                {
+                    "source": "Notice(\"A folder with the same name already exists\")",
+                    "target": "Notice(\"A folder with the same name already exists\")"
+                },
+                {
+                    "source": "setTitle(\"Insert folder overview\")",
+                    "target": "setTitle(\"Insert folder overview\")"
+                },
+                {
+                    "source": "Notice(\"Indexing files for folder overview plugin...\")",
+                    "target": "Notice(\"Indexing files for folder overview plugin...\")"
+                },
+                {
+                    "source": "Notice(\"Indexed files for folder overview plugin.\")",
+                    "target": "Notice(\"Indexed files for folder overview plugin.\")"
+                },
+                {
+                    "source": "Notice(\"Error creating folder overview (folder notes plugin) - check console for more details\")",
+                    "target": "Notice(\"Error creating folder overview (folder notes plugin) - check console for more details\")"
+                },
+                {
+                    "source": "setName(\"Select overview\")",
+                    "target": "setName(\"Select overview\")"
+                },
+                {
+                    "source": "Notice(\"Error handling file creation\")",
+                    "target": "Notice(\"Error handling file creation\")"
+                },
+                {
+                    "source": "text: \"A folder note for this folder already exists\"",
+                    "target": "text: \"A folder note for this folder already exists\""
+                },
+                {
+                    "source": "text: \"Are you sure you want to turn the note into a folder note and rename the existing folder note?\"",
+                    "target": "text: \"Are you sure you want to turn the note into a folder note and rename the existing folder note?\""
+                },
+                {
+                    "source": "text: \"Rename and don't ask again\"",
+                    "target": "text: \"Rename and don't ask again\""
+                },
+                {
+                    "source": "text: \"Don't ask again\"",
+                    "target": "text: \"Don't ask again\""
+                },
+                {
+                    "source": "text: \"Rename\"",
+                    "target": "text: \"Rename\""
+                },
+                {
+                    "source": "text: \"Cancel\"",
+                    "target": "text: \"Cancel\""
+                },
+                {
+                    "source": "text: \"Delete folder note\"",
+                    "target": "text: \"Delete folder note\""
+                },
+                {
+                    "source": "text: `Are you sure you want to delete the folder note '${this.file.name}' ?`",
+                    "target": "text: `Are you sure you want to delete the folder note '${this.file.name}' ?`"
+                },
+                {
+                    "source": "text: \"It will be moved to your system trash.\"",
+                    "target": "text: \"It will be moved to your system trash.\""
+                },
+                {
+                    "source": "text: 'It will be moved to your Obsidian trash, which is located in the \".trash\" hidden folder in your vault.'",
+                    "target": "text: 'It will be moved to your Obsidian trash, which is located in the \".trash\" hidden folder in your vault.'"
+                },
+                {
+                    "source": "text: \"It will be permanently deleted.\"",
+                    "target": "text: \"It will be permanently deleted.\""
+                },
+                {
+                    "source": "text: \"Delete and don't ask again\"",
+                    "target": "text: \"Delete and don't ask again\""
+                },
+                {
+                    "source": "text: \"Delete\"",
+                    "target": "text: \"Delete\""
+                },
+                {
+                    "source": "text: \"Excluded folder settings\"",
+                    "target": "text: \"Excluded folder settings\""
+                },
+                {
+                    "source": "text: \"Pattern settings\"",
+                    "target": "text: \"Pattern settings\""
+                },
+                {
+                    "source": "text: \"Whitelisted folder settings\"",
+                    "target": "text: \"Whitelisted folder settings\""
+                },
+                {
+                    "source": "text: \"Whitelisted pattern settings\"",
+                    "target": "text: \"Whitelisted pattern settings\""
+                },
+                {
+                    "source": "name = \"\"",
+                    "target": "name = \"\""
+                },
+                {
+                    "source": "text: \"Extension name\"",
+                    "target": "text: \"Extension name\""
+                },
+                {
+                    "source": "name = \"md\"",
+                    "target": "name = \"md\""
+                },
+                {
+                    "source": "name: \"manager:update\"",
+                    "target": "name: \"manager:update\""
+                },
+                {
+                    "source": "text: \"Create folder note for every folder\"",
+                    "target": "text: \"Create folder note for every folder\""
+                },
+                {
+                    "source": "text: \"Make sure to backup your vault before using this feature.\"",
+                    "target": "text: \"Make sure to backup your vault before using this feature.\""
+                },
+                {
+                    "source": "text: \"This feature will create a folder note for every folder in your vault.\"",
+                    "target": "text: \"This feature will create a folder note for every folder in your vault.\""
+                },
+                {
+                    "source": "text: \"Every folder that already has a folder note will be ignored.\"",
+                    "target": "text: \"Every folder that already has a folder note will be ignored.\""
+                },
+                {
+                    "source": "text: \"Every excluded folder will be ignored.\"",
+                    "target": "text: \"Every excluded folder will be ignored.\""
+                },
+                {
+                    "source": "name: \"You need to set the Templates folder in the Templater settings first.\"",
+                    "target": "name: \"You need to set the Templates folder in the Templater settings first.\""
+                },
+                {
+                    "source": "text: \"Keyboard shortcuts\"",
+                    "target": "text: \"Keyboard shortcuts\""
+                },
+                {
+                    "source": "text: \"Folder note behavior\"",
+                    "target": "text: \"Folder note behavior\""
+                },
+                {
+                    "source": "text: \"Automation settings\"",
+                    "target": "text: \"Automation settings\""
+                },
+                {
+                    "source": "text: \"Integration & compatibility\"",
+                    "target": "text: \"Integration & compatibility\""
+                },
+                {
+                    "source": "textContent = \"Front matter title plugin\"",
+                    "target": "textContent = \"Front matter title plugin\""
+                },
+                {
+                    "source": "text: \"Session & persistence\"",
+                    "target": "text: \"Session & persistence\""
+                },
+                {
+                    "source": "text: \"Style settings\"",
+                    "target": "text: \"Style settings\""
+                },
+                {
+                    "source": "name : \"\"",
+                    "target": "name : \"\""
+                },
+                {
+                    "source": "text: \"Folder overview settings\"",
+                    "target": "text: \"Folder overview settings\""
+                },
+                {
+                    "source": "text: \"Default folder overview settings\"",
+                    "target": "text: \"Default folder overview settings\""
+                },
+                {
+                    "source": "textContent = \"Folder title\"",
+                    "target": "textContent = \"Folder title\""
+                },
+                {
+                    "source": "text: \"Save\"",
+                    "target": "text: \"Save\""
+                },
+                {
+                    "source": "innerText = \"Edit overview\"",
+                    "target": "innerText = \"Edit overview\""
+                },
+                {
+                    "source": "innerText = \"markdown\"",
+                    "target": "innerText = \"markdown\""
+                },
+                {
+                    "source": "text: \"Global settings\"",
+                    "target": "text: \"Global settings\""
+                },
+                {
+                    "source": "text: \"Overviews default settings\"",
+                    "target": "text: \"Overviews default settings\""
+                },
+                {
+                    "source": "text: \"Edit the default settings for new folder overviews, \"",
+                    "target": "text: \"Edit the default settings for new folder overviews, \""
+                },
+                {
+                    "source": "text: \"this won't apply to already existing overviews.\"",
+                    "target": "text: \"this won't apply to already existing overviews.\""
+                },
+                {
+                    "source": "text: \"Find more information about the title in the documentation. There is also a list of variables you can use\"",
+                    "target": "text: \"Find more information about the title in the documentation. There is also a list of variables you can use\""
+                },
+                {
+                    "source": "text: \"Find more information about this setting in the documentation.\"",
+                    "target": "text: \"Find more information about this setting in the documentation.\""
+                },
+                {
+                    "source": "text: \"Manage whitelisted folders\"",
+                    "target": "text: \"Manage whitelisted folders\""
+                },
+                {
+                    "source": "name: \"General\"",
+                    "target": "name: \"General\""
+                },
+                {
+                    "source": "name: \"Folder overview\"",
+                    "target": "name: \"Folder overview\""
+                },
+                {
+                    "source": "name: \"Exclude folders\"",
+                    "target": "name: \"Exclude folders\""
+                },
+                {
+                    "source": "name: \"File explorer\"",
+                    "target": "name: \"File explorer\""
+                },
+                {
+                    "source": "name: \"Path\"",
+                    "target": "name: \"Path\""
+                },
+                {
+                    "source": "name: \"Use this file as the folder note for its parent folder\"",
+                    "target": "name: \"Use this file as the folder note for its parent folder\""
+                },
+                {
+                    "source": "name: \"Make a folder with this file as its folder note\"",
+                    "target": "name: \"Make a folder with this file as its folder note\""
+                },
+                {
+                    "source": "name: \"Create Markdown folder note for this folder\"",
+                    "target": "name: \"Create Markdown folder note for this folder\""
+                },
+                {
+                    "source": "name: `Create ${fileType} folder note for this folder`",
+                    "target": "name: `Create ${fileType} folder note for this folder`"
+                },
+                {
+                    "source": "name: `Create ${type} folder note for current active folder in file explorer`",
+                    "target": "name: `Create ${type} folder note for current active folder in file explorer`"
+                },
+                {
+                    "source": "name: \"Delete this folder's linked note\"",
+                    "target": "name: \"Delete this folder's linked note\""
+                },
+                {
+                    "source": "name: \"Delete folder note of current active folder in file explorer\"",
+                    "target": "name: \"Delete folder note of current active folder in file explorer\""
+                },
+                {
+                    "source": "name: \"Open this folder's linked note\"",
+                    "target": "name: \"Open this folder's linked note\""
+                },
+                {
+                    "source": "name: \"Open folder note of current active folder in file explorer\"",
+                    "target": "name: \"Open folder note of current active folder in file explorer\""
+                },
+                {
+                    "source": "name: \"Create folder note from selection\"",
+                    "target": "name: \"Create folder note from selection\""
+                },
+                {
+                    "source": "name: \"Edit folder overview\"",
+                    "target": "name: \"Edit folder overview\""
+                },
+                {
+                    "source": "name: \"Insert folder overview\"",
+                    "target": "name: \"Insert folder overview\""
+                },
+                {
+                    "source": "name = \"fn-folder-overview\"",
+                    "target": "name = \"fn-folder-overview\""
+                },
+                {
+                    "source": "text: \"Folder Overview settings\"",
+                    "target": "text: \"Folder Overview settings\""
+                }
+            ]
+        }
+    }
+}
