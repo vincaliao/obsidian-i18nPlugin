@@ -2,12 +2,12 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-icon-folder",
-        "version": "1.0.0",
+        "version": "2.14.7",
         "title": "Iconize",
         "description": "Iconize Localization & Tweaks",
         "language": "zh-cn",
         "supportedVersions": "2.14.7",
-        "author": ""
+        "author": "winna"
     },
     "dict": {
         "main.js": {
