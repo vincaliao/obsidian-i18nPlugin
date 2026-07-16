@@ -76,5 +76,31 @@
         "created_at": "2026-07-16T09:02:05.426Z",
         "updated_at": "2026-07-16T09:02:05.426Z",
         "type": "plugin"
+    },
+    {
+        "id": "EeW2o3JXCuwTmxhBVlHqf-JkbO-DEZBu",
+        "plugin": "folder-notes",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.8.26",
+        "supported_versions": "1.8.26",
+        "title": "Folder notes",
+        "description": "Folder notes Localization & Tweaks",
+        "hash": "7dceec9e7dceec9e7dceec9e7dceec9e",
+        "created_at": "2026-07-16T09:05:32.260Z",
+        "updated_at": "2026-07-16T09:05:32.260Z"
+    },
+    {
+        "id": "JjPeDp8bt2P6IJI8hCJJOitTytrvUdri",
+        "plugin": "obsidian42-brat",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "2.2.0",
+        "supported_versions": "2.2.0",
+        "title": "BRAT",
+        "description": "BRAT Localization & Tweaks",
+        "hash": "15c1276615c1276615c1276615c12766",
+        "created_at": "2026-07-16T09:05:32.262Z",
+        "updated_at": "2026-07-16T09:05:32.262Z"
     }
 ]
