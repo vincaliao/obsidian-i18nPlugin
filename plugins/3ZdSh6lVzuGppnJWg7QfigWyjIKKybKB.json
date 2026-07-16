@@ -2,12 +2,12 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "obsidian-local-images-plus",
-        "version": "1.0.0",
+        "version": "0.16.4",
         "title": "Local Images Plus",
         "description": "Local Images Plus Localization & Tweaks",
         "language": "zh-cn",
         "supportedVersions": "0.16.4",
-        "author": ""
+        "author": "winna"
     },
     "dict": {
         "main.js": {
