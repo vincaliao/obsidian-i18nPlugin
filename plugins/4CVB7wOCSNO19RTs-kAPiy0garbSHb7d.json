@@ -2,12 +2,12 @@
     "schemaVersion": 1,
     "metadata": {
         "plugin": "pdf-plus",
-        "version": "1.0.0",
+        "version": "0.40.31",
         "title": "PDF++",
         "description": "PDF++ Localization & Tweaks",
         "language": "zh-cn",
         "supportedVersions": "0.40.31",
-        "author": ""
+        "author": "winna"
     },
     "dict": {
         "main.js": {
