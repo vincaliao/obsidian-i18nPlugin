@@ -102,5 +102,18 @@
         "hash": "15c1276615c1276615c1276615c12766",
         "created_at": "2026-07-16T09:05:32.262Z",
         "updated_at": "2026-07-16T09:05:32.262Z"
+    },
+    {
+        "id": "OCf02BuHtq9Gkt4SU5jbCnlzg_CmYfTq",
+        "plugin": "obsidian-copy-block-link",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.4",
+        "supported_versions": "1.0.4",
+        "title": "Copy Block Link",
+        "description": "Get links to blocks and headings from Obsidian's right click menu",
+        "hash": "4f52adfd4f52adfd4f52adfd4f52adfd",
+        "created_at": "2026-07-20T07:16:26.326Z",
+        "updated_at": "2026-07-20T07:16:26.326Z"
     }
 ]
