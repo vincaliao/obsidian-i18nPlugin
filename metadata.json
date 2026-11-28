@@ -115,5 +115,18 @@
         "hash": "4f52adfd4f52adfd4f52adfd4f52adfd",
         "created_at": "2026-07-20T07:16:26.326Z",
         "updated_at": "2026-07-20T07:16:26.326Z"
+    },
+    {
+        "id": "WS9G27GCCMVeUl1I6S1zRTrNVPsoWUbb",
+        "plugin": "folderbridge",
+        "language": "zh-cn",
+        "version": "2.15.5-rc.7",
+        "supported_versions": "2.15.5-rc.7",
+        "title": "Folder Bridge",
+        "description": "Folder Bridge Localization & Tweaks",
+        "hash": "5d0e0bbc5d0e0bbc5d0e0bbc5d0e0bbc",
+        "created_at": "2026-11-28T08:23:31.001Z",
+        "updated_at": "2026-11-28T08:23:31.001Z",
+        "type": "plugin"
     }
 ]
