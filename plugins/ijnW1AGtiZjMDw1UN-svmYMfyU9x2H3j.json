@@ -1,0 +1,230 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "hide-folders",
+        "version": "1.5.3",
+        "title": "Hide Folders",
+        "description": "Hide Folders Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.5.3",
+        "author": "Vinca"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerHTML",
+                    "source": "<a href=\"https://github.com/JonasDoesThings/obsidian-hide-folders\" target=\"_blank\">obsidian-hide-folders</a>",
+                    "target": "<a href=\"https://github.com/JonasDoesThings/obsidian-hide-folders\" target=\"_blank\">obsidian-hide-folders</a>"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerText",
+                    "source": "Experimental & Unstable Settings",
+                    "target": "实验性设置（可能不稳定）"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "outerHTML",
+                    "source": "<a href='https://www.buymeacoffee.com/jonasdoesthings' target='_blank'><img src='https://cdn.buymeacoffee.com/buttons/default-orange.png' alt='Buy Me A Coffee' height='27' width='116'></a>",
+                    "target": "<a href='https://www.buymeacoffee.com/jonasdoesthings' target='_blank'><img src='https://cdn.buymeacoffee.com/buttons/default-orange.png' alt='请我喝杯咖啡' height='27' width='116'></a>"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[obsidian-hide-folders] failed to update obsidian ignore list. the API surface probably changed in an update. please report to https://github.com/JonasDoesThings/obsidian-hide-folders/issues",
+                    "target": "[obsidian-hide-folders] 无法更新 Obsidian 的排除列表。API 接口可能在某次更新中发生了变化。请在 https://github.com/JonasDoesThings/obsidian-hide-folders/issues 报告此问题。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[obsidian-hide-folders] failed to remove from obsidian ignore list. the API surface probably changed in an update. please report to https://github.com/JonasDoesThings/obsidian-hide-folders/issues",
+                    "target": "[obsidian-hide-folders] 无法从 Obsidian 的排除列表中移除条目。API 接口可能在某次更新中发生了变化。请在 https://github.com/JonasDoesThings/obsidian-hide-folders/issues 报告此问题。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The names of the folders to hide, one per line. Either exact folder-names, startsWith::FOLDERPREFIX, or endsWith::FOLDERSUFFIX",
+                    "target": "输入要隐藏的文件夹名称，每行一项。可以填写完整的文件夹名称，也可以用 startsWith::FOLDERPREFIX 匹配前缀，或用 endsWith::FOLDERSUFFIX 匹配后缀。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If enabled, 'SOMEFOLDER', 'someFolder', or 'sOmeFoldEr' will all be treated the same and matched.",
+                    "target": "启用后，匹配时不区分大小写，例如 'SOMEFOLDER'、'someFolder' 和 'sOmeFoldEr' 都会视为同一个名称。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If the configured folders should be hidden or not",
+                    "target": "是否隐藏已配置的文件夹。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Excluded files will be hidden in search, graph view, and unlinked mentions, less noticeable in quick switcher and link suggestions.",
+                    "target": "排除的文件不会出现在搜索结果、关系图谱和未链接的提及中，在快速切换和链接建议中也会降低显示优先级。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If enable there will be no bottom-bar indicator-text telling you if this plugin is active.",
+                    "target": "启用后，底部状态栏将不再显示用于提示此插件是否处于活动状态的文字。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Report issues or ideas, see the source code and contribute.",
+                    "target": "反馈问题或建议，查看源代码并参与贡献。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "If you like this open-source plugin, consider a small tip to support my unpaid work.",
+                    "target": "如果你喜欢这款开源插件，欢迎小额打赏，支持我的无偿开发工作。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Also hide hidden folders in the https://github.com/pjeby/quick-explorer plugin. Not affiliated with quick-explorer's author.",
+                    "target": "在 https://github.com/pjeby/quick-explorer 插件中也隐藏这些文件夹。本插件与 quick-explorer 的作者无关。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Folders to hide",
+                    "target": "要隐藏的文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Ignore upper/lowercase",
+                    "target": "忽略大小写"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide folders",
+                    "target": "隐藏文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Add hidden folders to Obsidian exclusion-list",
+                    "target": "将隐藏的文件夹添加到 Obsidian 的排除列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Hide bottom status-bar \"Folders are Hidden\" indicator",
+                    "target": "隐藏底部状态栏的“文件夹已隐藏”提示"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "GitHub",
+                    "target": "GitHub"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Donate",
+                    "target": "捐助"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Compatibility: quick-explorer by pjeby",
+                    "target": "兼容性：pjeby 开发的 quick-explorer"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "attachments\nendsWith::_attachments",
+                    "target": "attachments\nendsWith::_attachments"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Toggle visibility of hidden folders",
+                    "target": "切换隐藏文件夹的显示状态"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "error(\"[obsidian-hide-folders] failed to update obsidian ignore list. the API surface probably changed in an update. please report to https://github.com/JonasDoesThings/obsidian-hide-folders/issues\")",
+                    "target": "error(\"[obsidian-hide-folders] failed to update obsidian ignore list. the API surface probably changed in an update. please report to https://github.com/JonasDoesThings/obsidian-hide-folders/issues\")"
+                },
+                {
+                    "source": "error(\"[obsidian-hide-folders] failed to remove from obsidian ignore list. the API surface probably changed in an update. please report to https://github.com/JonasDoesThings/obsidian-hide-folders/issues\")",
+                    "target": "error(\"[obsidian-hide-folders] failed to remove from obsidian ignore list. the API surface probably changed in an update. please report to https://github.com/JonasDoesThings/obsidian-hide-folders/issues\")"
+                },
+                {
+                    "source": "setName(\"Folders to hide\")",
+                    "target": "setName(\"Folders to hide\")"
+                },
+                {
+                    "source": "setDesc(\"The names of the folders to hide, one per line. Either exact folder-names, startsWith::FOLDERPREFIX, or endsWith::FOLDERSUFFIX\")",
+                    "target": "setDesc(\"The names of the folders to hide, one per line. Either exact folder-names, startsWith::FOLDERPREFIX, or endsWith::FOLDERSUFFIX\")"
+                },
+                {
+                    "source": "setName(\"Ignore upper/lowercase\")",
+                    "target": "setName(\"Ignore upper/lowercase\")"
+                },
+                {
+                    "source": "setDesc(\"If enabled, 'SOMEFOLDER', 'someFolder', or 'sOmeFoldEr' will all be treated the same and matched.\")",
+                    "target": "setDesc(\"If enabled, 'SOMEFOLDER', 'someFolder', or 'sOmeFoldEr' will all be treated the same and matched.\")"
+                },
+                {
+                    "source": "setName(\"Hide folders\")",
+                    "target": "setName(\"Hide folders\")"
+                },
+                {
+                    "source": "setDesc(\"If the configured folders should be hidden or not\")",
+                    "target": "setDesc(\"If the configured folders should be hidden or not\")"
+                },
+                {
+                    "source": "setName(\"Add hidden folders to Obsidian exclusion-list\")",
+                    "target": "setName(\"Add hidden folders to Obsidian exclusion-list\")"
+                },
+                {
+                    "source": "setDesc(\"Excluded files will be hidden in search, graph view, and unlinked mentions, less noticeable in quick switcher and link suggestions.\")",
+                    "target": "setDesc(\"Excluded files will be hidden in search, graph view, and unlinked mentions, less noticeable in quick switcher and link suggestions.\")"
+                },
+                {
+                    "source": "setName('Hide bottom status-bar \"Folders are Hidden\" indicator')",
+                    "target": "setName('Hide bottom status-bar \"Folders are Hidden\" indicator')"
+                },
+                {
+                    "source": "setDesc(\"If enable there will be no bottom-bar indicator-text telling you if this plugin is active.\")",
+                    "target": "setDesc(\"If enable there will be no bottom-bar indicator-text telling you if this plugin is active.\")"
+                },
+                {
+                    "source": "setDesc(\"Report issues or ideas, see the source code and contribute.\")",
+                    "target": "setDesc(\"Report issues or ideas, see the source code and contribute.\")"
+                },
+                {
+                    "source": "setDesc(\"If you like this open-source plugin, consider a small tip to support my unpaid work.\")",
+                    "target": "setDesc(\"If you like this open-source plugin, consider a small tip to support my unpaid work.\")"
+                },
+                {
+                    "source": "setName(\"Compatibility: quick-explorer by pjeby\")",
+                    "target": "setName(\"Compatibility: quick-explorer by pjeby\")"
+                },
+                {
+                    "source": "setDesc(\"Also hide hidden folders in the https://github.com/pjeby/quick-explorer plugin. Not affiliated with quick-explorer's author.\")",
+                    "target": "setDesc(\"Also hide hidden folders in the https://github.com/pjeby/quick-explorer plugin. Not affiliated with quick-explorer's author.\")"
+                },
+                {
+                    "source": "name: \"Toggle visibility of hidden folders\"",
+                    "target": "name: \"Toggle visibility of hidden folders\""
+                },
+                {
+                    "source": "innerText = \"Experimental & Unstable Settings\"",
+                    "target": "innerText = \"Experimental & Unstable Settings\""
+                }
+            ]
+        }
+    }
+}
