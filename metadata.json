@@ -128,5 +128,18 @@
         "created_at": "2026-11-28T08:23:31.001Z",
         "updated_at": "2026-11-28T08:23:31.001Z",
         "type": "plugin"
+    },
+    {
+        "id": "ijnW1AGtiZjMDw1UN-svmYMfyU9x2H3j",
+        "plugin": "hide-folders",
+        "language": "zh-cn",
+        "version": "1.5.3",
+        "supported_versions": "1.5.3",
+        "title": "Hide Folders",
+        "description": "Hide Folders Localization & Tweaks",
+        "hash": "5b378e795b378e795b378e795b378e79",
+        "created_at": "2026-12-06T05:14:36.225Z",
+        "updated_at": "2026-12-06T05:14:36.225Z",
+        "type": "plugin"
     }
 ]
