@@ -1,0 +1,1632 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "advanced-rename-and-delete-handler",
+        "version": "3.7.3",
+        "title": "Advanced Rename and Delete Handler",
+        "description": "Advanced Rename and Delete Handler Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "3.7.3",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " (unloaded)",
+                    "target": " (未加载)"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ": ",
+                    "target": ": "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Settings proposed by ",
+                    "target": "设置建议来自 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " used to handle renames and deletions itself and no longer does. It proposes the settings it held, so this vault keeps behaving the way it did.",
+                    "target": " 以前会自行处理重命名和删除，现在已不再处理。它建议沿用原有设置，以保持此库的行为不变。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Renamed paths are still named in settings. Update them there:",
+                    "target": "设置中仍引用了重命名前的路径，请在设置中更新："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Installed, and doing nothing yet: renames and deletions stay with Obsidian until you turn on ",
+                    "target": "插件已安装，但尚未接管：重命名和删除仍由 Obsidian 处理，直到你启用 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " or ",
+                    "target": " 或 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "If you used an earlier version and never changed its settings, rename handling used to be on. Turn it back on to keep it.",
+                    "target": "如果你用过旧版且从未修改过设置，旧版默认会处理重命名。重新启用此功能即可保持原有行为。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether to handle renames and moves at all.",
+                    "target": "是否处理重命名和移动。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "When enabled, this plugin updates the links pointing at a renamed or moved file, replacing Obsidian's own link update.",
+                    "target": "启用后，当文件被重命名或移动时，此插件将代替 Obsidian 更新指向该文件的链接。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "When disabled, Obsidian updates the links on its own, and file name aliases are left as they are. Moving and renaming attachments are separate switches below, and work either way.",
+                    "target": "关闭此选项时，Obsidian 会自行更新链接，文件名别名保持不变。下方分别设有移动附件和重命名附件的开关，不受此选项影响。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Off by default, like everything else here: installing this plugin changes nothing until you turn something on.",
+                    "target": "和这里的其他选项一样，此选项默认关闭。安装插件不会改变任何行为，直到你开启某个选项。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether an attachment that collides with an existing file at the destination replaces it.",
+                    "target": "当附件与目标位置的现有文件同名时，是否覆盖该文件。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "⚠️ This deletes the file already at the destination. When disabled, the moved attachment is renamed instead.",
+                    "target": "⚠️ 此操作会删除目标位置原有的文件。关闭此选项时，移入的附件会改名。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether a rename or move that updated links ends with a notice saying how many links in how many files.",
+                    "target": "重命名或移动操作更新了链接后，是否显示通知，说明更新了多少个文件中的多少条链接。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "When disabled, a successful rename shows nothing. Warnings and errors still show.",
+                    "target": "关闭此选项后，重命名成功时不会显示通知。警告和错误仍会显示。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether a rename or move also rewrites the HTML paths it broke, such as ",
+                    "target": "重命名或移动时，是否一并修复因此失效的 HTML 路径，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Works whether or not this plugin handles renames. The first rename after turning it on reads every note once.",
+                    "target": "无论重命名是否由此插件处理，此选项都有效。开启后，首次重命名时会将所有笔记各读取一遍。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether a rename or move also rewrites the paths and names it broke inside Bases, such as ",
+                    "target": "重命名或移动时，是否一并修复 Obsidian「数据库」（Bases）中因此失效的路径和名称，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", in a base file or a base code block. Obsidian never updates them, so the base comes back empty.",
+                    "target": "，这些引用可能出现在数据库文件或数据库代码块中。Obsidian 不会更新这些引用，因此数据库会显示为空。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "A file named by its bare name is left alone when another file still has that name.",
+                    "target": "如果还有另一个同名文件，仅使用文件名的引用不会更新。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether a rename or move also rewrites a plain-text path held in properties (frontmatter), such as ",
+                    "target": "重命名或移动文件时，是否同时更新属性（frontmatter）中以纯文本保存的路径，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Only a value equal to the old path, extension included, is rewritten.",
+                    "target": "只有与旧路径完全一致的值才会更新，扩展名也必须一致。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether a rename or move that leaves its old path in the settings of Obsidian or another plugin, such as a templates folder, ends with a notice naming each setting.",
+                    "target": "重命名或移动后，如果 Obsidian 或其他插件的设置（例如模板文件夹）中仍保留旧路径，是否显示通知，逐项列出受影响的设置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Nothing is changed for you: a plugin keeps its settings in memory and would overwrite a fix made under it.",
+                    "target": "不会自动修改设置：插件会将设置保存在内存中，直接修改设置文件也会被插件覆盖。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether deleting a note also deletes the attachments only that note referenced.",
+                    "target": "删除笔记时，是否一并删除只有这篇笔记引用的附件。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "⚠️ An attachment still referenced by another note is never deleted, but everything else the note owned is.",
+                    "target": "⚠️ 仍被其他笔记引用的附件绝不会被删除，但这篇笔记的其余附件都会被删除。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether the folder a deleted note leaves empty is deleted too, the way ",
+                    "target": "删除笔记后，如果笔记所在的文件夹变空，是否一并删除该文件夹，如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " says.",
+                    "target": " 所述。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "When disabled, only the attachment folders a deletion leaves empty are deleted, and the note's own folder stays.",
+                    "target": "关闭此选项后，只会删除因此变空的附件文件夹，笔记所在的文件夹会保留。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Whether an attachment that survives a deletion, because another note still references it, is moved into that note's attachment folder.",
+                    "target": "删除笔记时，如果附件因仍被另一条笔记引用而保留，是否将其移到那条笔记的附件文件夹。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "When disabled, the attachment stays where the deleted note had put it.",
+                    "target": "关闭后，附件将留在已删除笔记原先存放它的位置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Which note adopts an attachment several notes reference, highest priority first.",
+                    "target": "多条笔记引用同一附件时，按优先级从高到低确定由哪条笔记接管该附件。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Insert each entry on a new line. An entry is an extension such as ",
+                    "target": "每行填写一个条目。条目可以是扩展名（例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", a ",
+                    "target": "）、"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " match, or a ",
+                    "target": " 匹配项，或 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "If the setting is empty, or two notes tie, the list settles nothing and the row below decides what happens.",
+                    "target": "如果此设置为空，或有两条笔记的优先级相同，列表将无法确定由哪条笔记接管，后续操作由下方设置决定。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "What to do when the priority list above settles nothing — it is empty, nothing in it matches, or two notes tie.",
+                    "target": "上方优先级列表无法确定由哪条笔记接管时要执行的操作：列表为空、没有匹配项，或有两条笔记的优先级相同。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Ask shows the notes keeping the attachment alive, says why the list did not decide, and moves the attachment into whichever one you pick.",
+                    "target": "选择“询问”会显示仍在引用该附件的笔记，说明列表未能作出决定的原因，并将附件移到你选中的笔记的附件文件夹。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Leave it in place keeps the attachment, and the folder holding it, exactly where they are.",
+                    "target": "选择“留在原处”会让附件及其所在的文件夹都保持在原位。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Files matching these entries are attachments even though their extension says otherwise.",
+                    "target": "匹配这些条目的文件会被视为附件，即使其扩展名并非附件类型。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", or a ",
+                    "target": "，或者用 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " property match such as ",
+                    "target": " 属性进行匹配，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", which is how ",
+                    "target": "，这就是 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " marks a drawing stored as markdown.",
+                    "target": " 标记以 Markdown 格式存储的绘图的方式。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "A property entry matches a markdown file only once Obsidian has indexed it.",
+                    "target": "属性条目只能匹配已被 Obsidian 编入索引的 Markdown 文件。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Handle only the following paths.",
+                    "target": "仅处理以下路径。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Insert each entry on a new line. An entry is a path from the vault root such as ",
+                    "target": "每行输入一个条目。条目可以是相对于库根目录的路径，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", a glob such as ",
+                    "target": "，也可以是 glob 模式，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "A glob without ",
+                    "target": "不含 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " matches a name at any depth, and one ending in ",
+                    "target": " 可匹配任意层级的名称，以 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " matches folders only. Every entry matches case-insensitively; escape ",
+                    "target": " 结尾的条目仅匹配文件夹。所有条目均不区分大小写；若要按字面匹配 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", ",
+                    "target": "、"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " with ",
+                    "target": "，请使用 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " to match it literally.",
+                    "target": " 进行转义。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "If the setting is empty, the whole vault is handled.",
+                    "target": "如果此设置留空，则处理整个仓库。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Leave the following paths alone.",
+                    "target": "跳过以下路径。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "If the setting is empty, no paths are excluded.",
+                    "target": "如果此设置留空，则不排除任何路径。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "No Intl support, please use an Intl polyfill!",
+                    "target": "当前环境不支持 Intl，请使用 Intl polyfill！"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "The translations loader for the language '${language}' returned no translations object",
+                    "target": "语言 '${language}' 的翻译加载器未返回翻译对象"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "The translations loader for the language '${language}' failed",
+                    "target": "语言 '${language}' 的翻译加载失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Bulk operation progress listener failed",
+                    "target": "批量操作的进度监听器出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Invalid settings from data.json. Expected Object, got: ${typeof data}",
+                    "target": "data.json 中的设置无效。应为对象，实际类型为：${typeof data}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Error processing item",
+                    "target": "处理该项时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to decode URL ${url}",
+                    "target": "无法解码 URL ${url}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Only canvas changes are supported for canvas files",
+                    "target": "画布文件仅支持更改画布"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Node not found",
+                    "target": "未找到节点"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Node text is not a string",
+                    "target": "节点文本不是字符串"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Bulk operation observer failed.",
+                    "target": "批量操作的观察器出错。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "A rename follow-up failed",
+                    "target": "重命名后的某项操作失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "${prefix}loaded namespace ${ns} for language ${lng}",
+                    "target": "${prefix}已为语言 ${lng} 加载命名空间 ${ns}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "initialized",
+                    "target": "初始化完成"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "OK",
+                    "target": "确定"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Cancel",
+                    "target": "取消"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Move to ${label}",
+                    "target": "移至 ${label}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Leave it here",
+                    "target": "留在原处"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Use the same answer for the rest of this deletion",
+                    "target": "本次删除中的其余项目均应用此选择"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "Attachment used by several notes",
+                    "target": "此附件被多篇笔记使用"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Reset to the current value, leaving this setting as it is",
+                    "target": "恢复为当前值，保持此设置不变"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Move the attachment into the attachment folder of ${notePath}",
+                    "target": "将附件移至笔记 ${notePath} 的附件文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Instance method `debug.destroy()` is deprecated and no longer does anything. It will be removed in the next major version of `debug`.",
+                    "target": "实例方法 `debug.destroy()` 已弃用，调用它不会产生任何效果。该方法将在 `debug` 的下一个主版本中移除。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "accessing an object - but returnObjects options is not enabled!",
+                    "target": "正在访问对象，但未启用 returnObjects 选项！"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Seems the loaded translations were in flat JSON format instead of nested. Either set keySeparator: false on init or make sure your translations are published in nested format.",
+                    "target": "加载的翻译似乎采用了扁平 JSON 格式，而不是嵌套格式。请在初始化时设置 keySeparator: false，或确保以嵌套格式发布翻译。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "It seems you are nesting recursively key: ${args[0]} in key: ${key[0]}",
+                    "target": "似乎在键 ${key[0]} 中递归嵌套了键 ${args[0]}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "key \"${usedKey}\" for languages \"${codes.join(\", \")}\" won't get resolved as namespace \"${usedNS}\" was not yet loaded",
+                    "target": "命名空间 \"${usedNS}\" 尚未加载，因此无法解析语言 \"${codes.join(\", \")}\" 的键 \"${usedKey}\""
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "This means something IS WRONG in your setup. You access the t function before i18next.init / i18next.loadNamespace / i18next.changeLanguage was done. Wait for the callback or Promise to resolve before accessing it!!!",
+                    "target": "这说明你的配置有问题。你在 i18next.init / i18next.loadNamespace / i18next.changeLanguage 执行完成前就调用了 t 函数。请务必等到回调执行或 Promise 兑现后再调用 t 函数！"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "rejecting language code not found in supportedLngs: ${c2}",
+                    "target": "拒绝使用语言代码 ${c2}，因为它不在 supportedLngs 中"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "no plural rule found for: ${code3}",
+                    "target": "未找到 ${code3} 的复数规则"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "nesting options string contains a variable inserted unescaped with {{- }}: if its value is attacker-controlled it can inject additional nesting options (e.g. redirect lng/ns). Use {{var}} there, which is escaped for the options, or sanitise untrusted input before passing it to t().",
+                    "target": "嵌套选项字符串中包含通过 {{- }} 插入的未转义变量：如果攻击者能控制该变量的值，就能注入额外的嵌套选项（例如更改 lng/ns 的指向）。请在此处改用 {{var}}，以便在选项中对变量值进行转义，或先对不可信的输入进行清理，再将其传给 t()。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "missed to pass in variable ${matchedVar} for interpolating ${str}",
+                    "target": "在对 ${str} 进行插值时，未传入变量 ${matchedVar}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "failed parsing options string in nesting for key ${key}",
+                    "target": "解析键 ${key} 的嵌套选项字符串失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "missed to resolve ${match[1]} for nesting ${str}",
+                    "target": "在嵌套表达式 ${str} 中未能解析 ${match[1]}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "No backend was added via i18next.use. Will not load resources.",
+                    "target": "未通过 i18next.use 添加后端，将不会加载资源。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "${prefix}loading namespace ${ns} for language ${lng} failed",
+                    "target": "${prefix}加载语言 ${lng} 的命名空间 ${ns} 失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "did not save key \"${key}\" as the namespace \"${namespace}\" was not yet loaded",
+                    "target": "命名空间 \"${namespace}\" 尚未加载，未保存键 \"${key}\""
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "init: no languageDetector is used and no lng is defined",
+                    "target": "init: 未使用 languageDetector，也未定义 lng"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "init: i18next is already initialized. You should call init just once!",
+                    "target": "init: i18next 已初始化。请只调用一次 init！"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "hydrate: call init() first, the instance has no resource store yet",
+                    "target": "hydrate: 实例尚无资源存储，请先调用 init()"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "t: called before init(); returning an empty string",
+                    "target": "t: 在 init() 之前调用了 t，返回空字符串"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "hasLoadedNamespace: i18next was not initialized",
+                    "target": "hasLoadedNamespace: i18next 尚未初始化"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "hasLoadedNamespace: i18n.languages were undefined or empty",
+                    "target": "hasLoadedNamespace: i18n.languages 未定义或为空"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Keys with collection values will be stringified due to JS Object restrictions: ${jsonStr}. Set mapAsMap: true to use object keys.",
+                    "target": "受 JS 对象的限制，集合类型的键将被转换为字符串：${jsonStr}。若要使用对象作为键，请设置 mapAsMap: true。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "[remark-wiki-link] Warning: please upgrade to remark 13 to use this plugin",
+                    "target": "[remark-wiki-link] 警告：请升级到 remark 13 后再使用此插件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "advanced-rename-and-delete-handler rescue-ambiguity-reason",
+                    "target": "advanced-rename-and-delete-handler rescue-ambiguity-reason"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "advanced-rename-and-delete-handler rescue-ambiguity-buttons",
+                    "target": "advanced-rename-and-delete-handler rescue-ambiguity-buttons"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "advanced-rename-and-delete-handler rescue-ambiguity-notes",
+                    "target": "advanced-rename-and-delete-handler rescue-ambiguity-notes"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "These enabled plugins declare this one as a dependency. Disabling or uninstalling it stops them until it is back. Select one to open its settings.",
+                    "target": "以下已启用的插件依赖此插件。禁用或卸载此插件后，这些插件将停止运行，直到此插件恢复可用。选择任意插件即可打开其设置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Whether renaming a note also rewrites the display text of the links that pointed at its old name.",
+                    "target": "重命名笔记时，是否同时更新原先指向旧名称的链接的显示文本。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Whether renaming a note also renames or moves its attachment folder alongside it.",
+                    "target": "重命名笔记时，是否同时重命名或移动其附件文件夹。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Whether renaming a note also renames the attachment files that travel with it, so their names keep matching the note.",
+                    "target": "重命名笔记时，是否同时重命名随笔记一起移动的附件文件，使附件名称与笔记名称保持一致。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "What to do with a folder that a deletion or a move has left empty.",
+                    "target": "如何处理因删除或移动操作而变空的文件夹。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Terminate an operation that times out. Switch it off so an operation paused on a breakpoint keeps running.",
+                    "target": "超时时终止操作。关闭此设置后，因断点暂停的操作不会因超时而终止。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Reset every setting to its default, or copy the settings to the clipboard as JSON and import them back, on this device or another one. The settings in use are kept as a recovery copy on this device before a reset or an import.",
+                    "target": "将所有设置恢复为默认值，或将设置以 JSON 格式复制到剪贴板，再导入此设备或其他设备。重置或导入前，当前设置会备份到此设备，以便恢复。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Validate every plugin-API call's arguments and return value against the contract the API declares, and throw on a mismatch.",
+                    "target": "根据插件 API 声明的约定，校验每次调用的参数和返回值。如有不符，则抛出异常。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "body external links",
+                    "target": "正文中的外部链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "frontmatter external links",
+                    "target": "文档属性中的外部链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "multi-value frontmatter external links",
+                    "target": "多值文档属性中的外部链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "multi-value frontmatter links",
+                    "target": "多值文档属性中的链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "empty",
+                    "source": "No items",
+                    "target": "没有条目"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Updates",
+                    "target": "更新"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Commands and menus",
+                    "target": "命令和菜单"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Plugins that depend on this one",
+                    "target": "依赖此插件的插件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Renames and moves",
+                    "target": "重命名和移动"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Deletions",
+                    "target": "删除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Scope",
+                    "target": "范围"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Debug mode: intentional placeholder error.${formatDebugGuideReference()}",
+                    "target": "调试模式：故意触发的占位错误。${formatDebugGuideReference()}"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "retryWithTimeout failed",
+                    "target": "retryWithTimeout 执行失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Retry completed successfully after ${String(attempt)} attempts",
+                    "target": "尝试 ${String(attempt)} 次后重试成功"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Retry attempt ${String(attempt)} completed unsuccessfully. Trying again in ${String(fullOptions.retryDelayInMilliseconds)} milliseconds",
+                    "target": "第 ${String(attempt)} 次重试失败。将在 ${String(fullOptions.retryDelayInMilliseconds)} 毫秒后再次重试"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Run with timeout failed",
+                    "target": "带超时限制的运行失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Execution time: ${String(duration)} milliseconds",
+                    "target": "执行耗时：${String(duration)} 毫秒"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Timed out after ${String(duration)} milliseconds",
+                    "target": "运行 ${String(duration)} 毫秒后超时"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "The API of the plugin \"${pluginId}\" has been revoked, because the plugin was unloaded.",
+                    "target": "插件 \"${pluginId}\" 已卸载，其 API 访问权限已撤销。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Tried to pop an empty stack",
+                    "target": "尝试从空栈中弹出元素"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Unexpected ${this.type} token in YAML stream",
+                    "target": "YAML 流中出现了意外的 ${this.type} 标记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Unexpected ${this.type} token in YAML document",
+                    "target": "YAML 文档中出现了意外的 ${this.type} 标记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Unexpected block-seq-ind on same line with key",
+                    "target": "键所在行出现了意外的 block-seq-ind 标记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "loop failed",
+                    "target": "循环执行失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Expected an argument list.",
+                    "target": "应提供参数列表。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Expected at most ${String(parameterList.length)} argument(s), got ${String(value.length)}.",
+                    "target": "最多接受 ${String(parameterList.length)} 个参数，但收到了 ${String(value.length)} 个。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Terminate operations on timeout",
+                    "target": "超时后终止操作"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Manage settings",
+                    "target": "管理设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "jwt",
+                    "target": "jwt"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Report a bug",
+                    "target": "报告错误"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Open demo vault",
+                    "target": "打开演示保管库"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Validate plugin-API payloads",
+                    "target": "验证插件 API 的有效载荷"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Unlock active note",
+                    "target": "解锁当前笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "attention",
+                    "target": "attention"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "autolink",
+                    "target": "autolink"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "definition",
+                    "target": "definition"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "list",
+                    "target": "list"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "finished",
+                    "target": "finished"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Delete empty folders",
+                    "target": "删除空文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should handle renames",
+                    "target": "应处理重命名操作"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should update file name aliases",
+                    "target": "应更新文件名别名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should rename attachment folder",
+                    "target": "应重命名附件文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should rename attachment files",
+                    "target": "应重命名附件文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should delete conflicting attachments",
+                    "target": "应删除冲突的附件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should handle deletions",
+                    "target": "应处理删除操作"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Empty folder behavior",
+                    "target": "空文件夹处理方式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should delete empty note folders",
+                    "target": "删除空的笔记文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should rescue shared attachments",
+                    "target": "保留共享附件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Note priorities",
+                    "target": "笔记优先级"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Treat as attachment extensions",
+                    "target": "视为附件的文件扩展名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Include paths",
+                    "target": "包含的路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Exclude paths",
+                    "target": "排除的路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Required by",
+                    "target": "依赖此项的内容"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should show link update notice",
+                    "target": "显示链接更新提示"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should update HTML links",
+                    "target": "更新 HTML 链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should update references inside Bases",
+                    "target": "更新数据库中的引用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should update plain paths in properties",
+                    "target": "更新属性中的纯文本路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Should warn about paths in settings",
+                    "target": "发现设置中有路径时发出警告"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "When several notes could adopt the attachment",
+                    "target": "有多篇笔记可接收该附件时"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "notice",
+                    "source": "{{pluginName}} can replace the built-in {{featureName}}: its hotkeys and commands then open {{pluginName}} instead, and the built-in commands leave the command palette.",
+                    "target": "{{pluginName}} 可以替代内置的 {{featureName}}。替代后，原有的快捷键和命令将改为打开 {{pluginName}}，内置命令将不再显示在命令面板中。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "notice",
+                    "source": "No enabled plugin needs {{pluginName}} any more. It was there for {{dependentPluginNames}}. Disable or uninstall it, or keep it?",
+                    "target": "已没有启用的插件依赖 {{pluginName}}。它原本是为 {{dependentPluginNames}} 安装的。要禁用、卸载还是保留它？"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "prompt",
+                    "source": "Ask which note adopts it",
+                    "target": "询问由哪篇笔记接收附件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "prop",
+                    "source": "Keep",
+                    "target": "保留"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "prop",
+                    "source": "Delete",
+                    "target": "删除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "prop",
+                    "source": "Delete with empty parents",
+                    "target": "删除并清理空的上级文件夹"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "skip",
+                    "source": "Leave it in place",
+                    "target": "留在原处"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Open demo vault for latest version (v${latestVersion})",
+                    "target": "打开最新版 (v${latestVersion}) 的演示库"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Open demo vault for current version (v${currentVersion})",
+                    "target": "打开当前版本 (v${currentVersion}) 的演示库"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Cancel",
+                    "target": "取消"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Each row shows what this plugin holds now and what is proposed. Edit a suggested value, or reset a row to keep the current one. Nothing is written until you press OK.",
+                    "target": "每一行都显示插件中的当前值和建议值。你可以修改建议值，也可以重置该行以保留当前值。点击「确定」后才会写入更改。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "${this.attachmentPath} survives this deletion because other notes still reference it, so the folder holding it survives too.",
+                    "target": "其他笔记仍在引用 ${this.attachmentPath}，因此此次删除操作会保留该附件及其所在的文件夹。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Pick the note that should adopt it, or leave it where it is.",
+                    "target": "选择一篇笔记来接管该附件，或将附件留在原处。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Still referenced by:",
+                    "target": "仍在引用此附件的笔记："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Should handle renames",
+                    "target": "处理重命名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Should handle deletions",
+                    "target": "处理删除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Open settings",
+                    "target": "打开设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Code block builder",
+                    "target": "代码块生成器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "{{pluginName}} release notes",
+                    "target": "{{pluginName}} 发布说明"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "checkbox",
+                    "target": "checkbox"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "text",
+                    "target": "text"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "error(\"No Intl support, please use an Intl polyfill!\")",
+                    "target": "error(\"No Intl support, please use an Intl polyfill!\")"
+                },
+                {
+                    "source": "appendText(\" (unloaded)\")",
+                    "target": "appendText(\" (unloaded)\")"
+                },
+                {
+                    "source": "appendText(`\n`)",
+                    "target": "appendText(`\n`)"
+                },
+                {
+                    "source": "error(`Invalid settings from data.json. Expected Object, got: ${typeof data}`)",
+                    "target": "error(`Invalid settings from data.json. Expected Object, got: ${typeof data}`)"
+                },
+                {
+                    "source": "appendText(\": \")",
+                    "target": "appendText(\": \")"
+                },
+                {
+                    "source": "appendText(`: ${descriptor.operationName}`)",
+                    "target": "appendText(`: ${descriptor.operationName}`)"
+                },
+                {
+                    "source": "Notice(`Updated ${pluralize(renamedLinks.size,\"link\")} in ${pluralize(renamedFilePaths.size,\"file\")}.`)",
+                    "target": "Notice(`Updated ${pluralize(renamedLinks.size,\"link\")} in ${pluralize(renamedFilePaths.size,\"file\")}.`)"
+                },
+                {
+                    "source": "Notice(`Attachment ${attachmentPath} is still used by other notes. It was moved to ${newAttachmentPath}.`)",
+                    "target": "Notice(`Attachment ${attachmentPath} is still used by other notes. It was moved to ${newAttachmentPath}.`)"
+                },
+                {
+                    "source": "Notice(`Attachment ${candidatePath} is still used by other notes. Its folder was moved to ${unitFolderMove.newFolderPath}.`)",
+                    "target": "Notice(`Attachment ${candidatePath} is still used by other notes. Its folder was moved to ${unitFolderMove.newFolderPath}.`)"
+                },
+                {
+                    "source": "Notice(`Updated ${pluralize(rewrittenCount,\"path\")} in the properties of ${pluralize(rewrittenFileCount,\"note\")}.`)",
+                    "target": "Notice(`Updated ${pluralize(rewrittenCount,\"path\")} in the properties of ${pluralize(rewrittenFileCount,\"note\")}.`)"
+                },
+                {
+                    "source": "Notice(`Updated ${pluralize(rewrittenCount,\"HTML link\")} in ${pluralize(rewrittenFileCount,\"file\")}.`)",
+                    "target": "Notice(`Updated ${pluralize(rewrittenCount,\"HTML link\")} in ${pluralize(rewrittenFileCount,\"file\")}.`)"
+                },
+                {
+                    "source": "appendText(\"Settings proposed by \")",
+                    "target": "appendText(\"Settings proposed by \")"
+                },
+                {
+                    "source": "appendText(\" used to handle renames and deletions itself and no longer does. It proposes the settings it held, so this vault keeps behaving the way it did.\")",
+                    "target": "appendText(\" used to handle renames and deletions itself and no longer does. It proposes the settings it held, so this vault keeps behaving the way it did.\")"
+                },
+                {
+                    "source": "setDesc(`Currently: ${formatMigratableSettingValue(row.currentValue)}`)",
+                    "target": "setDesc(`Currently: ${formatMigratableSettingValue(row.currentValue)}`)"
+                },
+                {
+                    "source": "setTooltip(\"Reset to the current value, leaving this setting as it is\")",
+                    "target": "setTooltip(\"Reset to the current value, leaving this setting as it is\")"
+                },
+                {
+                    "source": "error(\"Bulk operation observer failed.\",error)})}catch(error){console.error(\"Bulk operation observer failed.\",error)}}async runBulkOperation(kind,operation){if(this.isBulkOperationRunning)throw new Error(\"A bulk move is already running.\")",
+                    "target": "error(\"Bulk operation observer failed.\",error)})}catch(error){console.error(\"Bulk operation observer failed.\",error)}}async runBulkOperation(kind,operation){if(this.isBulkOperationRunning)throw new Error(\"A bulk move is already running.\")"
+                },
+                {
+                    "source": "setText(\"Attachment used by several notes\")",
+                    "target": "setText(\"Attachment used by several notes\")"
+                },
+                {
+                    "source": "setName(\"Use the same answer for the rest of this deletion\")",
+                    "target": "setName(\"Use the same answer for the rest of this deletion\")"
+                },
+                {
+                    "source": "setButtonText(`Move to ${label}`)",
+                    "target": "setButtonText(`Move to ${label}`)"
+                },
+                {
+                    "source": "setTooltip(`Move the attachment into the attachment folder of ${notePath}`)",
+                    "target": "setTooltip(`Move the attachment into the attachment folder of ${notePath}`)"
+                },
+                {
+                    "source": "setButtonText(\"Leave it here\")",
+                    "target": "setButtonText(\"Leave it here\")"
+                },
+                {
+                    "source": "appendText(\"Renamed paths are still named in settings. Update them there:\")",
+                    "target": "appendText(\"Renamed paths are still named in settings. Update them there:\")"
+                },
+                {
+                    "source": "appendText(\"Installed, and doing nothing yet: renames and deletions stay with Obsidian until you turn on \")",
+                    "target": "appendText(\"Installed, and doing nothing yet: renames and deletions stay with Obsidian until you turn on \")"
+                },
+                {
+                    "source": "appendText(\" or \")",
+                    "target": "appendText(\" or \")"
+                },
+                {
+                    "source": "setButtonText(\n`${dependent.pluginName} ${dependent.pluginVersion}`)",
+                    "target": "setButtonText(\n`${dependent.pluginName} ${dependent.pluginVersion}`)"
+                },
+                {
+                    "source": "appendText(\"Whether to handle renames and moves at all.\")",
+                    "target": "appendText(\"Whether to handle renames and moves at all.\")"
+                },
+                {
+                    "source": "appendText(\"When enabled, this plugin updates the links pointing at a renamed or moved file, replacing Obsidian's own link update.\")",
+                    "target": "appendText(\"When enabled, this plugin updates the links pointing at a renamed or moved file, replacing Obsidian's own link update.\")"
+                },
+                {
+                    "source": "appendText(\"When disabled, Obsidian updates the links on its own, and file name aliases are left as they are. Moving and renaming attachments are separate switches below, and work either way.\")",
+                    "target": "appendText(\"When disabled, Obsidian updates the links on its own, and file name aliases are left as they are. Moving and renaming attachments are separate switches below, and work either way.\")"
+                },
+                {
+                    "source": "appendText(\"Off by default, like everything else here: installing this plugin changes nothing until you turn something on.\")",
+                    "target": "appendText(\"Off by default, like everything else here: installing this plugin changes nothing until you turn something on.\")"
+                },
+                {
+                    "source": "appendText(\"Whether an attachment that collides with an existing file at the destination replaces it.\")",
+                    "target": "appendText(\"Whether an attachment that collides with an existing file at the destination replaces it.\")"
+                },
+                {
+                    "source": "appendText(\"Whether a rename or move that updated links ends with a notice saying how many links in how many files.\")",
+                    "target": "appendText(\"Whether a rename or move that updated links ends with a notice saying how many links in how many files.\")"
+                },
+                {
+                    "source": "appendText(\"When disabled, a successful rename shows nothing. Warnings and errors still show.\")",
+                    "target": "appendText(\"When disabled, a successful rename shows nothing. Warnings and errors still show.\")"
+                },
+                {
+                    "source": "appendText(\". Obsidian finds the file behind such a path but never updates it.\")",
+                    "target": "appendText(\". Obsidian finds the file behind such a path but never updates it.\")"
+                },
+                {
+                    "source": "appendText(\"Works whether or not this plugin handles renames. The first rename after turning it on reads every note once.\")",
+                    "target": "appendText(\"Works whether or not this plugin handles renames. The first rename after turning it on reads every note once.\")"
+                },
+                {
+                    "source": "appendText(\"Whether a rename or move also rewrites the paths and names it broke inside Bases, such as \")",
+                    "target": "appendText(\"Whether a rename or move also rewrites the paths and names it broke inside Bases, such as \")"
+                },
+                {
+                    "source": "appendText(\", in a base file or a base code block. Obsidian never updates them, so the base comes back empty.\")",
+                    "target": "appendText(\", in a base file or a base code block. Obsidian never updates them, so the base comes back empty.\")"
+                },
+                {
+                    "source": "appendText(\"A file named by its bare name is left alone when another file still has that name.\")",
+                    "target": "appendText(\"A file named by its bare name is left alone when another file still has that name.\")"
+                },
+                {
+                    "source": "appendText(\"Whether a rename or move also rewrites a plain-text path held in properties (frontmatter), such as \")",
+                    "target": "appendText(\"Whether a rename or move also rewrites a plain-text path held in properties (frontmatter), such as \")"
+                },
+                {
+                    "source": "appendText(\". Obsidian updates only the links in properties, not bare paths.\")",
+                    "target": "appendText(\". Obsidian updates only the links in properties, not bare paths.\")"
+                },
+                {
+                    "source": "appendText(\"Only a value equal to the old path, extension included, is rewritten.\")",
+                    "target": "appendText(\"Only a value equal to the old path, extension included, is rewritten.\")"
+                },
+                {
+                    "source": "appendText(\"Whether a rename or move that leaves its old path in the settings of Obsidian or another plugin, such as a templates folder, ends with a notice naming each setting.\")",
+                    "target": "appendText(\"Whether a rename or move that leaves its old path in the settings of Obsidian or another plugin, such as a templates folder, ends with a notice naming each setting.\")"
+                },
+                {
+                    "source": "appendText(\"Nothing is changed for you: a plugin keeps its settings in memory and would overwrite a fix made under it.\")",
+                    "target": "appendText(\"Nothing is changed for you: a plugin keeps its settings in memory and would overwrite a fix made under it.\")"
+                },
+                {
+                    "source": "appendText(\"Whether deleting a note also deletes the attachments only that note referenced.\")",
+                    "target": "appendText(\"Whether deleting a note also deletes the attachments only that note referenced.\")"
+                },
+                {
+                    "source": "appendText(\"Whether the folder a deleted note leaves empty is deleted too, the way \")",
+                    "target": "appendText(\"Whether the folder a deleted note leaves empty is deleted too, the way \")"
+                },
+                {
+                    "source": "appendText(\" says.\")",
+                    "target": "appendText(\" says.\")"
+                },
+                {
+                    "source": "appendText(\"When disabled, only the attachment folders a deletion leaves empty are deleted, and the note's own folder stays.\")",
+                    "target": "appendText(\"When disabled, only the attachment folders a deletion leaves empty are deleted, and the note's own folder stays.\")"
+                },
+                {
+                    "source": "appendText(\"Whether an attachment that survives a deletion, because another note still references it, is moved into that note's attachment folder.\")",
+                    "target": "appendText(\"Whether an attachment that survives a deletion, because another note still references it, is moved into that note's attachment folder.\")"
+                },
+                {
+                    "source": "appendText(\"When disabled, the attachment stays where the deleted note had put it.\")",
+                    "target": "appendText(\"When disabled, the attachment stays where the deleted note had put it.\")"
+                },
+                {
+                    "source": "appendText(\"Which note adopts an attachment several notes reference, highest priority first.\")",
+                    "target": "appendText(\"Which note adopts an attachment several notes reference, highest priority first.\")"
+                },
+                {
+                    "source": "appendText(\"Insert each entry on a new line. An entry is an extension such as \")",
+                    "target": "appendText(\"Insert each entry on a new line. An entry is an extension such as \")"
+                },
+                {
+                    "source": "appendText(\", a \")",
+                    "target": "appendText(\", a \")"
+                },
+                {
+                    "source": "appendText(\" match, or a \")",
+                    "target": "appendText(\" match, or a \")"
+                },
+                {
+                    "source": "appendText(\"If the setting is empty, or two notes tie, the list settles nothing and the row below decides what happens.\")",
+                    "target": "appendText(\"If the setting is empty, or two notes tie, the list settles nothing and the row below decides what happens.\")"
+                },
+                {
+                    "source": "appendText(\"Ask shows the notes keeping the attachment alive, says why the list did not decide, and moves the attachment into whichever one you pick.\")",
+                    "target": "appendText(\"Ask shows the notes keeping the attachment alive, says why the list did not decide, and moves the attachment into whichever one you pick.\")"
+                },
+                {
+                    "source": "appendText(\"Leave it in place keeps the attachment, and the folder holding it, exactly where they are.\")",
+                    "target": "appendText(\"Leave it in place keeps the attachment, and the folder holding it, exactly where they are.\")"
+                },
+                {
+                    "source": "appendText(\"Files matching these entries are attachments even though their extension says otherwise.\")",
+                    "target": "appendText(\"Files matching these entries are attachments even though their extension says otherwise.\")"
+                },
+                {
+                    "source": "appendText(\", or a \")",
+                    "target": "appendText(\", or a \")"
+                },
+                {
+                    "source": "appendText(\" property match such as \")",
+                    "target": "appendText(\" property match such as \")"
+                },
+                {
+                    "source": "appendText(\", which is how \")",
+                    "target": "appendText(\", which is how \")"
+                },
+                {
+                    "source": "appendText(\" marks a drawing stored as markdown.\")",
+                    "target": "appendText(\" marks a drawing stored as markdown.\")"
+                },
+                {
+                    "source": "appendText(\"A property entry matches a markdown file only once Obsidian has indexed it.\")",
+                    "target": "appendText(\"A property entry matches a markdown file only once Obsidian has indexed it.\")"
+                },
+                {
+                    "source": "appendText(\"Handle only the following paths.\")",
+                    "target": "appendText(\"Handle only the following paths.\")"
+                },
+                {
+                    "source": "appendText(\"Insert each entry on a new line. An entry is a path from the vault root such as \")",
+                    "target": "appendText(\"Insert each entry on a new line. An entry is a path from the vault root such as \")"
+                },
+                {
+                    "source": "appendText(\", a glob such as \")",
+                    "target": "appendText(\", a glob such as \")"
+                },
+                {
+                    "source": "appendText(\"A glob without \")",
+                    "target": "appendText(\"A glob without \")"
+                },
+                {
+                    "source": "appendText(\" matches a name at any depth, and one ending in \")",
+                    "target": "appendText(\" matches a name at any depth, and one ending in \")"
+                },
+                {
+                    "source": "appendText(\" matches folders only. Every entry matches case-insensitively; escape \")",
+                    "target": "appendText(\" matches folders only. Every entry matches case-insensitively; escape \")"
+                },
+                {
+                    "source": "appendText(\", \")",
+                    "target": "appendText(\", \")"
+                },
+                {
+                    "source": "appendText(\" with \")",
+                    "target": "appendText(\" with \")"
+                },
+                {
+                    "source": "appendText(\" to match it literally.\")",
+                    "target": "appendText(\" to match it literally.\")"
+                },
+                {
+                    "source": "appendText(\"If the setting is empty, the whole vault is handled.\")",
+                    "target": "appendText(\"If the setting is empty, the whole vault is handled.\")"
+                },
+                {
+                    "source": "appendText(\"If the setting is empty, no paths are excluded.\")",
+                    "target": "appendText(\"If the setting is empty, no paths are excluded.\")"
+                },
+                {
+                    "source": "description:\"Terminate an operation that times out. Switch it off so an operation paused on a breakpoint keeps running.\"",
+                    "target": "description:\"Terminate an operation that times out. Switch it off so an operation paused on a breakpoint keeps running.\""
+                },
+                {
+                    "source": "name:\"Handle rename: {{oldPath}} -> {{newPath}}\"",
+                    "target": "name:\"Handle rename: {{oldPath}} -> {{newPath}}\""
+                },
+                {
+                    "source": "name:\"Manage settings\"",
+                    "target": "name:\"Manage settings\""
+                },
+                {
+                    "source": "text:`Open demo vault for latest version (v${latestVersion})`",
+                    "target": "text:`Open demo vault for latest version (v${latestVersion})`"
+                },
+                {
+                    "source": "text:`Open demo vault for current version (v${currentVersion})`",
+                    "target": "text:`Open demo vault for current version (v${currentVersion})`"
+                },
+                {
+                    "source": "name:\"Report a bug\"",
+                    "target": "name:\"Report a bug\""
+                },
+                {
+                    "source": "name:\"Open demo vault\"",
+                    "target": "name:\"Open demo vault\""
+                },
+                {
+                    "source": "description:\"Validate every plugin-API call's arguments and return value against the contract the API declares, and throw on a mismatch.\"",
+                    "target": "description:\"Validate every plugin-API call's arguments and return value against the contract the API declares, and throw on a mismatch.\""
+                },
+                {
+                    "source": "name:\"Validate plugin-API payloads\"",
+                    "target": "name:\"Validate plugin-API payloads\""
+                },
+                {
+                    "source": "name:\"Unlock active note\"",
+                    "target": "name:\"Unlock active note\""
+                },
+                {
+                    "source": "description:\"body external links\"",
+                    "target": "description:\"body external links\""
+                },
+                {
+                    "source": "description:\"frontmatter external links\"",
+                    "target": "description:\"frontmatter external links\""
+                },
+                {
+                    "source": "description:\"multi-value frontmatter external links\"",
+                    "target": "description:\"multi-value frontmatter external links\""
+                },
+                {
+                    "source": "description:\"multi-value frontmatter links\"",
+                    "target": "description:\"multi-value frontmatter links\""
+                },
+                {
+                    "source": "name:\"Delete empty folders\"",
+                    "target": "name:\"Delete empty folders\""
+                },
+                {
+                    "source": "name:\"Should handle renames\"",
+                    "target": "name:\"Should handle renames\""
+                },
+                {
+                    "source": "name:\"Should update file name aliases\"",
+                    "target": "name:\"Should update file name aliases\""
+                },
+                {
+                    "source": "name:\"Should rename attachment folder\"",
+                    "target": "name:\"Should rename attachment folder\""
+                },
+                {
+                    "source": "name:\"Should rename attachment files\"",
+                    "target": "name:\"Should rename attachment files\""
+                },
+                {
+                    "source": "name:\"Should delete conflicting attachments\"",
+                    "target": "name:\"Should delete conflicting attachments\""
+                },
+                {
+                    "source": "name:\"Should handle deletions\"",
+                    "target": "name:\"Should handle deletions\""
+                },
+                {
+                    "source": "name:\"Empty folder behavior\"",
+                    "target": "name:\"Empty folder behavior\""
+                },
+                {
+                    "source": "name:\"Should delete empty note folders\"",
+                    "target": "name:\"Should delete empty note folders\""
+                },
+                {
+                    "source": "name:\"Should rescue shared attachments\"",
+                    "target": "name:\"Should rescue shared attachments\""
+                },
+                {
+                    "source": "name:\"Note priorities\"",
+                    "target": "name:\"Note priorities\""
+                },
+                {
+                    "source": "name:\"Include paths\"",
+                    "target": "name:\"Include paths\""
+                },
+                {
+                    "source": "name:\"Exclude paths\"",
+                    "target": "name:\"Exclude paths\""
+                },
+                {
+                    "source": "text:\"Each row shows what this plugin holds now and what is proposed. Edit a suggested value, or reset a row to keep the current one. Nothing is written until you press OK.\"",
+                    "target": "text:\"Each row shows what this plugin holds now and what is proposed. Edit a suggested value, or reset a row to keep the current one. Nothing is written until you press OK.\""
+                },
+                {
+                    "source": "text:`${this.attachmentPath} survives this deletion because other notes still reference it, so the folder holding it survives too.`",
+                    "target": "text:`${this.attachmentPath} survives this deletion because other notes still reference it, so the folder holding it survives too.`"
+                },
+                {
+                    "source": "text:\"Still referenced by:\"",
+                    "target": "text:\"Still referenced by:\""
+                },
+                {
+                    "source": "text:\"Should handle renames\"",
+                    "target": "text:\"Should handle renames\""
+                },
+                {
+                    "source": "text:\"Should handle deletions\"",
+                    "target": "text:\"Should handle deletions\""
+                },
+                {
+                    "source": "text:\"Open settings\"",
+                    "target": "text:\"Open settings\""
+                },
+                {
+                    "source": "name:\"Required by\"",
+                    "target": "name:\"Required by\""
+                },
+                {
+                    "source": "name:\"Should show link update notice\"",
+                    "target": "name:\"Should show link update notice\""
+                },
+                {
+                    "source": "name:\"Should update HTML links\"",
+                    "target": "name:\"Should update HTML links\""
+                },
+                {
+                    "source": "name:\"Should update plain paths in properties\"",
+                    "target": "name:\"Should update plain paths in properties\""
+                },
+                {
+                    "source": "name:\"Should warn about paths in settings\"",
+                    "target": "name:\"Should warn about paths in settings\""
+                },
+                {
+                    "source": "name:\"When several notes could adopt the attachment\"",
+                    "target": "name:\"When several notes could adopt the attachment\""
+                },
+                {
+                    "source": "name:\"Treat as attachment extensions\"",
+                    "target": "name:\"Treat as attachment extensions\""
+                }
+            ]
+        }
+    }
+}
